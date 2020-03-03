@@ -6,9 +6,9 @@ The installation instructions below were tested on a Windows 10 machine running 
 Xming is a Xwindows server that needs to be installed to display the graphical user interface of MAGIQ. It is also something that needs to be relaunched after every reboot. You can download and install Xming from: <a href="https://sourceforge.net/projects/xming/">here</a>.
 
 ### Windows Subsystem for Linux
-In the Microsoft Store, search for Ubuntu 16.04 LTS and install the product. Ensure that the version of Ubuntu you are installing is 16.04 and not 18.04. _There are plans to update MAGIQ so it will be compatible with Ubuntu 18.04 in the near future._
+In the Microsoft Store, search for Ubuntu and install the product. To enable WSL, you will need to change some permissions on your computer.  You can enable WSL according to [these](https://docs.microsoft.com/en-us/windows/wsl/install-win10) instructions.
 
-After installation, Ubuntu 16.04 LTS will appear as an "App" in the start menu and you should be able to launch a terminal by clicking on its icon. On first launch, you will be asked for a username and a password. Make sure you remember the password, because it will be needed for any `sudo` commands.
+After installation, Ubuntu will appear as an "App" in the start menu and you should be able to launch a terminal by clicking on its icon. On first launch, you will be asked for a username and a password. Make sure you remember the password, because it will be needed for any `sudo` commands.
 
 ### Python
 Once you are in a Ubuntu terminal, you should be able to check your version of Python. Check by typing:
