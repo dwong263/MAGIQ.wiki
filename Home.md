@@ -4,11 +4,24 @@ MAGIQ stands for MRS Analysis, Generation, and In-Vivo Quantification. This soft
 * [Installation Instructions](Installation)
 
 # Usage
-After downloading MAGIQ, launch the program using the command:
-
+Navigate to the folder containing the MAGIQ files and launch the program with the following commands:
 ```
+cd /mnt/c/Users/<username>/Software/MAGIQ
 python main.py
 ```
+You can launch the individual programs of the MAGIQ Software Suite using:
+```
+python pints.py
+python apps.py
+python fitman.py
+python spices.py
+python barstool.py
+```
+You can also run the "Rodent Version" of BARSTOOL using the command:
+```
+python barstoolrv.py
+```
+Note that the "Rodent Version" of Barstool requires MATLAB with the MATLAB Engine API for Python installed, as it relies on a MATLAB script for rodent brain extraction. Currently BarstoolRV only works on a Linux machine with MATLAB and MATLAB Engine API installed.
 
 # Included Tools
 ## PINTS (Prior Information Templates)
