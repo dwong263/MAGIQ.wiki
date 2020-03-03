@@ -2,7 +2,7 @@
 MAGIQ was written in Python 2.7 on a Ubuntu 16.04 system and was intended for use with Linux systems (i.e. Linux or Windows Subsystem for Linux). Installation instructions were tested on a Ubuntu 18.04 system as well as a Ubuntu 16.04 Windows Subsystem for Linux system. Installation instructions for MacOS have not been tested, but should work. Please contact me if you run into any problems, and I will update the installation instructions accordingly. Also, I am aware that Python 2.7 is no longer officially supported; there are plans to update the code base to Python 3.
 
 You can find the installation instructions for each operating system below:
-* [Installation Instructions: Windows 10](wiki/Installation:-Windows-10)
+* [Installation Instructions: Windows 10](/Installation:-Windows-10)
 * [Installation Instructions: Ubuntu](Installation Instructions: Ubuntu)
 * [Installation Instructions: MacOS](Installation Instructions: MacOS)
 
