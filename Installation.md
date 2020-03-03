@@ -227,7 +227,7 @@ fsleyes
 ## Launch MAGIQ
 Your installation is now complete! Navigate to the folder containing the MAGIQ files and launch the program with the following commands:
 ```
-cd /mnt/c/Users/acronin/Software/MAGIQ
+cd /mnt/c/Users/<username>/Software/MAGIQ
 python main.py
 ```
 You can launch the individual programs of the MAGIQ Software Suite using:
