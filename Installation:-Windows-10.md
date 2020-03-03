@@ -10,12 +10,19 @@ In the Microsoft Store, search for Ubuntu and install the product. To enable WSL
 
 After installation, Ubuntu will appear as an "App" in the start menu and you should be able to launch a terminal by clicking on its icon. On first launch, you will be asked for a username and a password. Make sure you remember the password, because it will be needed for any `sudo` commands.
 
+### Quick and Dirty Install
+You can either follow the rest of the instructions or below, or use the install script provided. Run the script by typing:
+```
+sudo bash ./install.sh
+```
+Then skip ahead to the ["Post Installation"](#post-installation) section.
+
 ### Python
 Once you are in a Ubuntu terminal, you should be able to check your version of Python. Check by typing:
 ```
 python -V
 ```
-Python 2.7 should already be installed in Ubuntu 16.04 and should be the default version of python. _There are plans update MAGIQ to Python 3.x in the near future._
+Python 2.7 should already be installed and should be the default version of python (Ubuntu 16.04). _There are plans update MAGIQ to Python 3.x in the near future._
 
 ### pip
 All python libraries will be installed using `pip`. Install and upgrade pip by typing the following commands in the terminal:
@@ -25,9 +32,7 @@ sudo pip install --upgrade pip
 ```
 
 ## git
-MAGIQ is hosted on CFMM's Gitlab server. You can access it using this <a href="https://git.cfmm.robarts.ca/bartha-lab/MAGIQ">link</a>. In order to download it, you will need to get access to the CFMM Gitlab servers, and you may need to get access to the MAGIQ repository. Some of MAGIQ's dependencies may also have code hosted on Github. 
-
-To download code from both Gitlab and Github, you will need `git`. Install `git` using the following commands:
+To download code from Github, you will need `git`. Install `git` using the following commands:
 ```
 sudo apt install git
 ```
@@ -43,7 +48,7 @@ cd Software
 ## Clone the Repository
 After you obtain access to the CFMM Gitlab server, you can obtain all the software by cloning the repository:
 ```
-git clone https://git.cfmm.robarts.ca/bartha-lab/MAGIQ
+git clone https://github.com/dwong263/MAGIQ
 ```
 
 ## IDL
@@ -164,7 +169,7 @@ Where would you like the FSL install to be (including the FSL folder name? [/usr
 ```
 ### Setup Your Shell
 After installation, FSL needs to be properly configured in your terminal.
-1. Change to your home directory and open the `.profile` file using VIM.
+1. Change to your home directory and open the `.bashrc` file using VIM.
 ```
 cd ~
 vim .profile
@@ -210,8 +215,19 @@ Close `fslview` and test `fsleyes`. To open `fsleyes`, simply enter the command:
 fsleyes
 ```
 
+## Post Installation
+Ensure the following lines are present in your `.profile` file.
+```
+export DISPLAY=localhost:0.0
+
+FSLDIR=/usr/local/fsl 
+. ${FSLDIR}/etc/fslconf/fsl.sh 
+PATH=${FSLDIR}/bin:${PATH} 
+export FSLDIR PATH
+```
+
 ## Launch MAGIQ
-Your installation is now complete! Navigate to the folder containing the MAGIQ files and launch the program with the following commands:
+Your installation is now complete! Close your terminal and open a new one. Navigate to the folder containing the MAGIQ files and launch the program with the following commands:
 ```
 cd /mnt/c/Users/<username>/Software/MAGIQ
 python main.py
