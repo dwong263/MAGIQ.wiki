@@ -1,30 +1,30 @@
 The installation instructions below were tested on a Windows 10 machine running Ubuntu 16.04 using the Windows Subsystem for Linux (WSL), but should work for Ubuntu 18.04 using WSL. You can install WSL according to [these](https://docs.microsoft.com/en-us/windows/wsl/install-win10) instructions. It is assumed that you have a basic understanding of how to use and navigate a UNIX terminal.
 
-# Installation Instructions
-## Installing the Basics
-### Xming
+# Installing the Basics
+## Xming
 Xming is a Xwindows server that needs to be installed to display the graphical user interface of MAGIQ. It is also something that needs to be relaunched after every reboot. You can download and install Xming from: <a href="https://sourceforge.net/projects/xming/">here</a>.
 
-### Windows Subsystem for Linux
+## Windows Subsystem for Linux
 In the Microsoft Store, search for Ubuntu and install the product. To enable WSL, you will need to change some permissions on your computer.  You can enable WSL according to [these](https://docs.microsoft.com/en-us/windows/wsl/install-win10) instructions.
 
 After installation, Ubuntu will appear as an "App" in the start menu and you should be able to launch a terminal by clicking on its icon. On first launch, you will be asked for a username and a password. Make sure you remember the password, because it will be needed for any `sudo` commands.
 
-### Quick and Dirty Install
+# Quick and Dirty Install
 You can either follow the rest of the instructions or below, or use the install script provided. Run the script by typing:
 ```
 sudo bash ./install.sh
 ```
 Then skip ahead to the ["Post Installation"](#post-installation) section.
 
-### Python
+# Detailed Installation Instructions
+## Python
 Once you are in a Ubuntu terminal, you should be able to check your version of Python. Check by typing:
 ```
 python -V
 ```
 Python 2.7 should already be installed and should be the default version of python (Ubuntu 16.04). _There are plans update MAGIQ to Python 3.x in the near future._
 
-### pip
+## pip
 All python libraries will be installed using `pip`. Install and upgrade pip by typing the following commands in the terminal:
 ```
 sudo apt install python-pip
@@ -215,7 +215,7 @@ Close `fslview` and test `fsleyes`. To open `fsleyes`, simply enter the command:
 fsleyes
 ```
 
-## Post Installation
+# Post Installation
 Ensure the following lines are present in your `.profile` file.
 ```
 export DISPLAY=localhost:0.0
@@ -226,7 +226,7 @@ PATH=${FSLDIR}/bin:${PATH}
 export FSLDIR PATH
 ```
 
-## Launch MAGIQ
+# Launch MAGIQ
 Your installation is now complete! Close your terminal and open a new one. Navigate to the folder containing the MAGIQ files and launch the program with the following commands:
 ```
 cd /mnt/c/Users/<username>/Software/MAGIQ
