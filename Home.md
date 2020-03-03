@@ -1,7 +1,7 @@
 # About MAGIQ
 MAGIQ stands for MRS Analysis, Generation, and In-Vivo Quantification. This software software is used by the Bartha Lab to generate simulated prior-knowledge templates, post-process spectra, to fit spectra, and to quantify metabolite concentrations. MAGIQ incorporates previously used tools such as PINTS, FITMAN, and BARSTOOL. All future development of these tools will be under the MAGIQ umbrella.
 
-* [Installation Instructions](Installation: Overview)
+* [Installation Instructions](Installation Overview)
 
 # Usage
 Navigate to the folder containing the MAGIQ files and launch the program with the following commands:
