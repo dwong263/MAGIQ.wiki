@@ -17,7 +17,7 @@ PINTS is organized in a tabbed format. The tabs represent the steps you need to 
 
 Instructions for each tab are given below:
 
-* Simulate
+* [Simulate](../wiki/PINTS:-Simulate-Tab)
 * Load Experiment
 * Edit Metabolites
 * Plot Metabolites
