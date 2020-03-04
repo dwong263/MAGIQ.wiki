@@ -29,7 +29,7 @@ PINTS is a program used to generate simulated semi-LASER 1 H-MRS prior informati
 * visualize the basis sets
 * generate FITMAN compatible `*.cst`, `*.ges`, and `*.dat` files
 
-See the [PINTS User Guide](PINTS User Guide) for usage instructions.
+See the [PINTS User Guide](../wiki/PINTS:-Overview) for usage instructions.
 
 ## FITMAN
 FITMAN is a program used to post-process and fit MR spectra collected in-vivo. With FITMAN, you can:
