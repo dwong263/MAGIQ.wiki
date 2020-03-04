@@ -1,7 +1,9 @@
 This tab runs simulations of pre-loaded pulse sequences at varying field strengths. Some pulse sequence parameters can be modified. The results of the simulations can be used by PINTS to produce simulated basis sets used for fitting spectra collected using 1H-MRS.
 
 ## Simulation Options
+<p align="center">
 <img src="images/pints_simulate_simoptions.png" alt="PINTS Simulation Options" width="500">
+</p>
 
 A brief description of each option is provided below.
 * **Field Strength:** Simulations can be run for 7T, 3T, and 9.4T field strengths.
@@ -17,10 +19,14 @@ Two macromolecule models are included with PINTS:
 
 1. **If you selected the 3T field strength**, the model detailed in [this paper](https://www.ncbi.nlm.nih.gov/pubmed/26800478) will be included. In this paper, an experimentally acquired macromolecule baseline was collected using an inversion recovery sequence (TI = 750 ms) at 3T. The macromolecule baseline is shown below (Figure 2 in the paper):
 
+<p align="center">
 <img alt="3T Macromolcule Baseline" src="https://onlinelibrary.wiley.com/cms/asset/924d3613-e38f-47f1-a88f-3fd0593b9d37/mrm26103-fig-0002-m.jpg" width="300">
+</p>
 
 2. **If you selected the 7T or 9.4T field strength**, the model detailed in [this paper](https://onlinelibrary.wiley.com/doi/full/10.1002/nbm.4002) will be included. In this paper, an experimentally acquired macromolecule baseline was collected using an inversion recovery sequence at 7T detailed [here](https://onlinelibrary.wiley.com/doi/10.1002/mrm.25380). The macromolecule baseline is shown below (Figure 1 in the paper):
 
-<img alt="7T Macromolecule Baseline" src="https://onlinelibrary.wiley.com/cms/asset/90e4fd40-cd7d-4173-a532-b263b46ba7d7/nbm4002-fig-0001-m.jpg" width="300">
+<p align="center">
+<img alt="7T Macromolecule Baseline" src="https://onlinelibrary.wiley.com/cms/asset/90e4fd40-cd7d-4173-a532-b263b46ba7d7/nbm4002-fig-0001-m.jpg" width="500">
+</p>
 
 _more to come ..._
