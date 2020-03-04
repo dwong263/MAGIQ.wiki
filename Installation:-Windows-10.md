@@ -49,7 +49,7 @@ You can either follow the rest of the instructions or below, or use the install 
 ```
 sudo bash ./install.sh
 ```
-Then skip ahead to the ["Post Installation"](#post-installation) section.
+Then skip ahead to the ["Post Installation"](#5-post-installation) section.
 
 # 4. Detailed Installation Instructions
 ## IDL
