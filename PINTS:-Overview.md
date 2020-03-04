@@ -11,7 +11,9 @@ PINTS (**P**rior **In**formation **T**emplate**s**) is a program used to generat
 # Layout
 PINTS is organized in a tabbed format. The tabs represent the steps you need to complete to generate a simulated basis set. 
 
+<p align="center">
 <img src="images/pints_overview.png" alt="PINTS Layout" width="800">
+</p>
 
 Instructions for each tab are given below:
 
