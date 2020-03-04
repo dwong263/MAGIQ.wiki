@@ -13,11 +13,14 @@ A brief description of each option is provided below.
 ### Macromolecules
 You can add an empirically measured macromolecule model to the results of the simulation by selecting the "_Include macromolecules in the simulation._" option. Note that macromolecules in real life have a shorter T<sub>2</sub> than metabolites, so if you are using a long echo-time, it would not make physical sense to include a macromolecule model in your basis set.
 
-Two models are included with PINTS:
+Two macromolecule models are included with PINTS:
 
-**If you selected the 3T field strength**, the model detailed in [this paper](https://www.ncbi.nlm.nih.gov/pubmed/26800478) will be included. In this paper, an experimentally acquired macromolecule baseline was collected using an inversion recovery sequence (TI = 750 ms) at 3T. The macromolecule baseline is shown below (Figure 2 in the paper):
-![3T Macromolcule Baseline](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5215417/bin/MRM-77-34-g002.jpg)
+1. **If you selected the 3T field strength**, the model detailed in [this paper](https://www.ncbi.nlm.nih.gov/pubmed/26800478) will be included. In this paper, an experimentally acquired macromolecule baseline was collected using an inversion recovery sequence (TI = 750 ms) at 3T. The macromolecule baseline is shown below (Figure 2 in the paper):
 
-**If you selected the 7T or 9.4T field strength**, the model detailed in [this paper](https://onlinelibrary.wiley.com/doi/full/10.1002/nbm.4002) will be included. In this paper, an experimentally acquired macromolecule baseline was collected using an inversion recovery sequence
+<img alt="3T Macromolcule Baseline" src="https://onlinelibrary.wiley.com/cms/asset/924d3613-e38f-47f1-a88f-3fd0593b9d37/mrm26103-fig-0002-m.jpg" width="300">
+
+2. **If you selected the 7T or 9.4T field strength**, the model detailed in [this paper](https://onlinelibrary.wiley.com/doi/full/10.1002/nbm.4002) will be included. In this paper, an experimentally acquired macromolecule baseline was collected using an inversion recovery sequence at 7T detailed [here](). The macromolecule baseline is shown below (Figure 1 in the paper):
+
+<img alt="7T Macromolecule Baseline" src="https://onlinelibrary.wiley.com/cms/asset/90e4fd40-cd7d-4173-a532-b263b46ba7d7/nbm4002-fig-0001-m.jpg" width="300">
 
 _more to come ..._
