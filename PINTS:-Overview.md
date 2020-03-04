@@ -7,3 +7,18 @@ PINTS (**P**rior **In**formation **T**emplate**s**) is a program used to generat
 * Visualize the simulated basis sets.
 * Define relationships between shifts, amplitudes, and phases on the simulated basis sets and generate FITMAN compatible constraint files (*.cst).
 * Based on the defined constraints, generate FITMAN compatible guess files (*.ges).
+
+# Layout
+PINTS is organized in a tabbed format. The tabs represent the steps you need to complete to generate a simulated basis set. 
+
+<img src="images/pints_overview.png" alt="PINTS Layout" width="500">
+
+Instructions for each tab are given below:
+
+* Simulate
+* Load Experiment
+* Edit Metabolites
+* Plot Metabolites
+* Export Basis Set
+* Generate Constraint File
+* Generate Guess File
