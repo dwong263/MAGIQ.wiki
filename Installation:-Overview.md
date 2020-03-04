@@ -4,7 +4,7 @@ MAGIQ was written in Python 2.7 on a Ubuntu 16.04 system and was intended for us
 You can find the installation instructions for each operating system below:
 * [Installation Instructions: Windows 10](../wiki/Installation:-Windows-10)
 * [Installation Instructions: Ubuntu](../wiki/Installation:-Ubuntu)
-* [Installation Instructions: MacOS](Installation Instructions: MacOS) _... coming soon ..._
+* [Installation Instructions: MacOS](../wiki/Installation:-MacOS)
 
 The installation instructions below are for a Windows 10 machine running Ubuntu 16.04 using the Windows Subsystem for Linux. Ubuntu commands will also work on a native Ubuntu system. It is assumed that you have a basic understanding of how to use and navigate a UNIX terminal.
 
