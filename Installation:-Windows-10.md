@@ -1,6 +1,6 @@
 The installation instructions below were tested on a Windows 10 machine running Ubuntu 16.04 using the Windows Subsystem for Linux (WSL), but should work for Ubuntu 18.04 using WSL. You can install WSL according to [these](https://docs.microsoft.com/en-us/windows/wsl/install-win10) instructions. It is assumed that you have a basic understanding of how to use and navigate a UNIX terminal.
 
-# Installing the Basics
+# 1. Installing the Basics
 ## Xming
 Xming is a Xwindows server that needs to be installed to display the graphical user interface of MAGIQ. It is also something that needs to be relaunched after every reboot. You can download and install Xming from: <a href="https://sourceforge.net/projects/xming/">here</a>.
 
@@ -9,14 +9,6 @@ In the Microsoft Store, search for Ubuntu and install the product. To enable WSL
 
 After installation, Ubuntu will appear as an "App" in the start menu and you should be able to launch a terminal by clicking on its icon. On first launch, you will be asked for a username and a password. Make sure you remember the password, because it will be needed for any `sudo` commands.
 
-# Quick and Dirty Install
-You can either follow the rest of the instructions or below, or use the install script provided. Run the script by typing:
-```
-sudo bash ./install.sh
-```
-Then skip ahead to the ["Post Installation"](#post-installation) section.
-
-# Detailed Installation Instructions
 ## Python
 Once you are in a Ubuntu terminal, you should be able to check your version of Python. Check by typing:
 ```
@@ -37,6 +29,7 @@ To download code from Github, you will need `git`. Install `git` using the follo
 sudo apt install git
 ```
 
+# 2. Obtaining the Software
 ## Make a Folder for Your Software
 To keep all the software in one place, it is suggested that you install MAGIQ (and associated dependencies) within an easily locatable folder. One suggestion is to create a "Software" folder in your home directory in Windows:
 ```
@@ -51,6 +44,14 @@ After you obtain access to the CFMM Gitlab server, you can obtain all the softwa
 git clone https://github.com/dwong263/MAGIQ
 ```
 
+# 3. Quick and Dirty Install
+You can either follow the rest of the instructions or below, or use the install script provided. Run the script by typing:
+```
+sudo bash ./install.sh
+```
+Then skip ahead to the ["Post Installation"](#post-installation) section.
+
+# 4. Detailed Installation Instructions
 ## IDL
 ### Download IDL
 1. You can obtain the latest version of IDL and the IDL Virtual Machine from <a href="https://www.harrisgeospatial.com/Software-Technology/IDL">Harris Geospatial Solutions</a>. You can also download an older version of IDL from <a href="https://uwoca-my.sharepoint.com/:u:/g/personal/dwong263_uwo_ca/ETljG6xM4A5Nui3ZgvaHBrcBEDmW7yrJUeQmxiYk6eha2Q?e=I2pfWi">here</a>.
@@ -215,7 +216,7 @@ Close `fslview` and test `fsleyes`. To open `fsleyes`, simply enter the command:
 fsleyes
 ```
 
-# Post Installation
+# 5. Post Installation
 Ensure the following lines are present in your `.profile` file.
 ```
 export DISPLAY=localhost:0.0
@@ -226,7 +227,7 @@ PATH=${FSLDIR}/bin:${PATH}
 export FSLDIR PATH
 ```
 
-# Launch MAGIQ
+# 6. Launch MAGIQ
 Your installation is now complete! Close your terminal and open a new one. Navigate to the folder containing the MAGIQ files and launch the program with the following commands:
 ```
 cd /mnt/c/Users/<username>/Software/MAGIQ
