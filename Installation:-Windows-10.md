@@ -4,7 +4,7 @@ The installation instructions below were tested on a Windows 10 machine running 
 ## Xming
 Xming is a Xwindows server that needs to be installed to display the graphical user interface of MAGIQ. It is also something that needs to be relaunched after every reboot. You can download and install Xming from: <a href="https://sourceforge.net/projects/xming/">here</a>.
 
-Depending on your screen resolution, fonts can be rendered very small using Xming. Change this by navigating to `C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Xming`. Right-click on the Xming shortcut and select `Properties`. Add `-dpi 108` to the `Target:` field.
+Depending on your screen resolution, fonts can be rendered very small using Xming. Change this by navigating to `C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Xming`. Right-click on the Xming shortcut and select `Properties`. Add `-dpi 96` to the `Target:` field.
 
 <img src="images/installation_w10xming.png" width="300" alt="Configuring Xming">
 
