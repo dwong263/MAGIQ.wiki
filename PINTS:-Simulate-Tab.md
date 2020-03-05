@@ -1,6 +1,7 @@
+# Overview
 This tab runs simulations of pre-loaded pulse sequences at varying field strengths. Some pulse sequence parameters can be modified. The results of the simulations can be used by PINTS to produce simulated basis sets used for fitting spectra collected using 1H-MRS.
 
-## Simulation Options
+# Simulation Options
 <p align="center">
 <img src="images/pints_simulate_simoptions.png" alt="PINTS Simulation Options" width="500">
 </p>
@@ -12,7 +13,7 @@ A brief description of each option is provided below.
 * **Echo Time:** The time from the start of the pulse sequence to the center of the recorded echo.
 * **PPM Range:** The frequency range to be simulated.
 
-### Macromolecules
+## Macromolecules
 You can add an empirically measured macromolecule model to the results of the simulation by selecting the "_Include macromolecules in the simulation._" option. Note that macromolecules in real life have a shorter T<sub>2</sub> than metabolites, so if you are using a long echo-time, it would not make physical sense to include a macromolecule model in your basis set.
 
 Two macromolecule models are included with PINTS:
@@ -29,4 +30,27 @@ Two macromolecule models are included with PINTS:
 <img alt="7T Macromolecule Baseline" src="https://onlinelibrary.wiley.com/cms/asset/90e4fd40-cd7d-4173-a532-b263b46ba7d7/nbm4002-fig-0001-m.jpg" width="500">
 </p>
 
+# Pulse Sequences
+Currently, you can run either one of two pre-loaded semi-LASER sequences or a LASER sequence:
+* If "7 T (297.2 MHz)" is selected in the _Simulation Options_ panel, the semi-LASER sequence is identical to the one loaded on the 7T MRI at the Centre for Functional and Metabolic Mapping at Western University (London, ON). 
+* If "3 T (123.3 MHz)" is selected in the _Simulation Options_ panel, the semi-LASER sequence is identical to the one loaded on the 7T MRI at the Centre for Functional and Metabolic Mapping at Western University (London, ON), but use different pulse shapes. The pulse shapes used when "3 T (123.3 MHz)" is selected are the same as those used for the semi-LASER sequence loaded on the combined PET/3T MRI system at St. Joseph's Health Care (London, ON).
+* The LASER sequence is identical to the one loaded on the old Varian 9.4T MRI.
+
+_Notes: 
+* There are plans to add the semi-LASER sequence on the new Bruker 9.4T MRI.
+* The simulations assume a perfectly homogenous B<sub>0</sub> field and do not account for gradient effects._
+
+## semi-LASER Sequence
+The semi-LASER sequence consists of an asymmetric 90-degree SLR-optimized sinc excitation pulse with two pairs of adiabatic refocussing pulses and is described in detail in [this paper](https://onlinelibrary.wiley.com/doi/full/10.1002/mrm.22708) and is shown below (Figure 1 in the paper). _Note that the VAPOR and OVS portion of the sequence is not simulated in PINTS._
+
+<p align="center">
+<img src="https://onlinelibrary.wiley.com/cms/asset/c37fff9f-56be-4533-81ed-004d0afd5be8/mfig001.jpg" width="800">
+</p>
+
+### Pulse Shapes ("7 T (297.2 MHz)" is selected)
+
+### Pulse Shapes ("3 T (123.3 MHz)" is selected)
+
+
+### Sequence Options
 _more to come ..._
