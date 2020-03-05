@@ -50,8 +50,8 @@ The semi-LASER sequence consists of an asymmetric 90-degree SLR-optimized sinc e
 ### Pulse Shapes (7T)
 If the "7 T (297.2 MHz)" option is selected, the following pulse shapes are used:
 <p align="center">
-<img src="images/pints_simulate_90EXCITE_0.004sec.png">
-<img src="images/pints_simulate_180AFP_0.008sec.png">
+<img src="images/pints_simulate_90EXCITE_0.004sec.png" width="300">
+<img src="images/pints_simulate_180AFP_0.008sec.png" width="300">
 </p>
 The 90-degree excitation pulse is shown on the left and the adiabatic full passage pulse is shown on the right. From top to bottom the real and imaginary parts of the pulse, the amplitude modulation function, and the frequency modulation function are shown, respectively.
 
@@ -64,4 +64,33 @@ If the "3 T (123.3 MHz)" option is selected, the following pulse shapes are used
 The 90-degree excitation pulse is shown on the left and the adiabatic full passage pulse is shown on the right. From top to bottom the real and imaginary parts of the pulse, the amplitude modulation function, and the frequency modulation function are shown, respectively.
 
 ### Sequence Options
+The semi-LASER sequence has several options that can be adjusted:
+* **90 Degree SLR Pulse Length:** The length of the 90-degree excitation pulse in microseconds.
+* **90 Degree SLR Fudge Factor:** _Option is deprecated, do not change._
+* **180 Degree AFP Pulse Length:** The length 
+
+### Automatic Sequence Calibration
+
+## LASER Sequence
+### Pulse Shapes
+### Sequence Options
+### Automatic Sequence Calibration
+
+# Binning Options
+A binning process is used after the simulations are complete to remove degenerate peaks from the output. PINTS uses [the PyGamma Library](https://scion.duhs.duke.edu/vespa/gamma/wiki/PyGamma) as a back end to do the simulations and the transition tables calculated by the GAMMA density matrix simulations frequently contain a large number of transitions caused by degenerate splittings and other processes.
+
+At the conclusion of each simulation run a routine is called to extract lines from the transition table. These lines are then normalized using a closed form calculation based on the number of spins. To reduce the number of lines required for display, multiple lines are blended by binning them together based on their PPM locations and phases. The following parameters can be used to customize these procedures:
+
+* **Peak Search Range, Low/High (PPM):** the range in PPM that is searched for lines from the metabolite simulation.
+* **Peak Blending Tolerance (PPM and Degrees):** the width of the bins (+/- in PPM and +/- in Phase Degrees) that are used to blend the lines in the simulation. Lines that are included in the same bin are summed using complex addition based on Amplitude and Phase.
+
+<p align="center>
+<img src="images/pints_simulate_binningparams.png" width="400">
+</p>
+
+# Running the Simulation
+This is easy! Hit the "Confirm Simulation Parameters" button. Some information about the simulation you are about to run will appear in the "Simulation Console." This is your opportunity to tweak any simulation parameters if you wanted. Once you are happy with the options you have, hit the "Run Simulation" button. The program will simulate up to 4 metabolites in parallel.
+
+# Simulation Results
+
 _more to come ..._
