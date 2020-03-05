@@ -86,10 +86,13 @@ The calibration occurs as follows:
 1. The sequence is run with an ideal 90 degree pulse while stepping up the pulse strength of the 180 degree AFP pulse. The amplitude of the calibration metabolite is recorded after each iteration of the pulse sequence is run.
 2. The calibration metabolite amplitude vs. the AFP pulse strength is plotted and a sigmoid function is fitted to the curve (green = initial guess, red = final fit). Using the fitted function, an AFP pulse strength from the adiabatic region is chosen.
 3. Using the calibrated AFP pulse strength, the sequence is run while stepping up the pulse strength of the 90-degree excitation pulse. Again,t he amplitude of the calibration metabolite is recorded after each iteration of the pulse sequence is run.
+
 <p align="center">
 <img src="images/pints_simulate_180calibrate.png" width="300">
 </p>
+
 4. The calibration metabolite amplitude vs. the 90-degree excitation pulse strength is plotted and a sine function is fitted to the curve (green = initial guess, red = final fit). Using the fitted function, the 90-degree excitation pulse strength is chosen to be the strength at which the peak of sinusoid occurs.
+
 <p align="center">
 <img src="images/pints_simulate_90calibrate.png" width="300">
 </p>
