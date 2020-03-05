@@ -64,12 +64,35 @@ If the "3 T (123.3 MHz)" option is selected, the following pulse shapes are used
 The 90-degree excitation pulse is shown on the left and the adiabatic full passage pulse is shown on the right. From top to bottom the real and imaginary parts of the pulse, the amplitude modulation function, and the frequency modulation function are shown, respectively.
 
 ### Sequence Options
-The semi-LASER sequence has several options that can be adjusted:
+The semi-LASER sequence has several pulse sequence parameters that can be adjusted:
 * **90 Degree SLR Pulse Length:** The length of the 90-degree excitation pulse in microseconds.
 * **90 Degree SLR Fudge Factor:** _Option is deprecated, do not change._
 * **180 Degree AFP Pulse Length:** The length of the adiabatic full passage pulse in microseconds.
+* **RF Offset:** This is equivalent to the centre frequency used on the scanner. This is typically the frequency of water (4.7 ppm).
+
+<p align="centre">
+<img src="images/pints_simulate_slaseroptions.png" width="400">
+</p>
 
 ### Automatic Sequence Calibration
+PINTS will automatically calibrate the semi-LASER pulse strengths to ensure a proper 90-degree excitation occurs and that the adiabatic full passage pulses are of sufficient strength that they are operating in the adiabatic domain. Because the exact scanner environment is not replicated in the simulation, the pulse amplitudes that PINTS comes up with may not necessarily match the ones used on the scanner. 
+
+The semi-LASER sequence has several calibration parameters that can be adjusted:
+* **90 Degree SLR Pulse Amplitudes (Minimum/Maximum):** This sets the range of 90-degree pulse strengths that the program will calibrate over.
+* **180 Degree AFP Pulse Amplitudes (Minimum/Maximum):** This sets the range of adiabatic full passage pulse strengths that the program will calibrate over.
+* **Calibration Metabolite:** The amplitude of this metabolite will be measured for to calibrate the pulses.
+
+The calibration occurs as follows:
+1. The sequence is run with an ideal 90 degree pulse while stepping up the pulse strength of the 180 degree AFP pulse. The amplitude of the calibration metabolite is recorded after each iteration of the pulse sequence is run.
+2. The calibration metabolite amplitude vs. the AFP pulse strength is plotted and a sigmoid function is fitted to the curve (green = initial guess, red = final fit). Using the fitted function, an AFP pulse strength from the adiabatic region is chosen.
+3. Using the calibrated AFP pulse strength, the sequence is run while stepping up the pulse strength of the 90-degree excitation pulse. Again,t he amplitude of the calibration metabolite is recorded after each iteration of the pulse sequence is run.
+<p align="center">
+<img src="images/pints_simulate_180calibrate.png" width="300">
+</p>
+4. The calibration metabolite amplitude vs. the 90-degree excitation pulse strength is plotted and a sine function is fitted to the curve (green = initial guess, red = final fit). Using the fitted function, the 90-degree excitation pulse strength is chosen to be the strength at which the peak of sinusoid occurs.
+<p align="center">
+<img src="images/pints_simulate_90calibrate.png" width="300">
+</p>
 
 ## LASER Sequence
 ### Pulse Shapes
