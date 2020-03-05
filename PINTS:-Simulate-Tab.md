@@ -58,8 +58,8 @@ The 90-degree excitation pulse is shown on the left and the adiabatic full passa
 ### Pulse Shapes (3T)
 If the "3 T (123.3 MHz)" option is selected, the following pulse shapes are used:
 <p align="center">
-<img src="images/pints_simulate_90EXCITE_0.00896sec.png">
-<img src="images/pints_simulate_180AFP_0.00896sec.png">
+<img src="images/pints_simulate_90EXCITE_0.00896sec.png" width="300">
+<img src="images/pints_simulate_180AFP_0.00896sec.png" width="300">
 </p>
 The 90-degree excitation pulse is shown on the left and the adiabatic full passage pulse is shown on the right. From top to bottom the real and imaginary parts of the pulse, the amplitude modulation function, and the frequency modulation function are shown, respectively.
 
