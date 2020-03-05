@@ -80,9 +80,11 @@ The semi-LASER sequence has several options that can be adjusted:
 A binning process is used after the simulations are complete to remove degenerate peaks from the output. PINTS uses [the PyGamma Library](https://scion.duhs.duke.edu/vespa/gamma/wiki/PyGamma) as a back end to do the simulations and the transition tables calculated by the GAMMA density matrix simulations frequently contain a large number of transitions caused by degenerate splittings and other processes.
 
 At the conclusion of each simulation run a routine is called to extract lines from the transition table. These lines are then normalized using a closed form calculation based on the number of spins. To reduce the number of lines required for display, multiple lines are blended by binning them together based on their PPM locations and phases. The following parameters can be used to customize these procedures:
-<p align="center>
+
+<p align="center">
 <img src="images/pints_simulate_binningparams.png" width="400">
 </p>
+
 * **Peak Search Range, Low/High (PPM):** the range in PPM that is searched for lines from the metabolite simulation.
 * **Peak Blending Tolerance (PPM and Degrees):** the width of the bins (+/- in PPM and +/- in Phase Degrees) that are used to blend the lines in the simulation. Lines that are included in the same bin are summed using complex addition based on Amplitude and Phase.
 
