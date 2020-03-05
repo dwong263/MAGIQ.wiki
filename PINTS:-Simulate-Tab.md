@@ -85,7 +85,7 @@ The semi-LASER sequence has several calibration parameters that can be adjusted:
 The calibration occurs as follows:
 1. The sequence is run with an ideal 90 degree pulse while stepping up the pulse strength of the 180 degree AFP pulse. The amplitude of the calibration metabolite is recorded after each iteration of the pulse sequence is run.
 2. The calibration metabolite amplitude vs. the AFP pulse strength is plotted and a sigmoid function is fitted to the curve (green = initial guess, red = final fit). Using the fitted function, an AFP pulse strength from the adiabatic region is chosen.
-3. Using the calibrated AFP pulse strength, the sequence is run while stepping up the pulse strength of the 90-degree excitation pulse. Again,t he amplitude of the calibration metabolite is recorded after each iteration of the pulse sequence is run.
+3. Using the calibrated AFP pulse strength, the sequence is run while stepping up the pulse strength of the 90-degree excitation pulse. Again, the amplitude of the calibration metabolite is recorded after each iteration of the pulse sequence is run.
 
 <p align="center">
 <img src="images/pints_simulate_180calibrate.png" width="300">
@@ -98,9 +98,52 @@ The calibration occurs as follows:
 </p>
 
 ## LASER Sequence
+The LASER sequence consists of a non-selective adiabatic half passage pulse and 3 pairs of adiabatic full passage refocussing pulses. It is described in detail [here](https://www.sciencedirect.com/science/article/pii/S1090780701923407?via%3Dihub) and is shown below (Figure 15 in the paper):
+
+<p align="center">
+<img src="images/pints_simulate_laserseq.png" width="600">
+</p>
+
 ### Pulse Shapes
+The LASER sequence uses the following pulse shapes:
+<p align="center">
+<img src="images/pints_simulate_90AHP_0.002sec.png" width="300">
+<img src="images/pints_simulate_180AFP_0.001sec.png" width="300">
+</p>
+The adiabatic half passage pulse is shown on the left and the adiabatic full passage pulse is shown on the right. From top to bottom the real and imaginary parts of the pulse, the amplitude modulation function, and the frequency modulation function are shown, respectively.
+
 ### Sequence Options
+The LASER sequence has several pulse sequence parameters that can be adjusted:
+* **AHP Pulse Length:** The length of the adiabatic half passage pulse in microseconds.
+* **AFP Pulse Length:** The length of the adiabatic full passage pulse in microseconds.
+* **RF Offset:** This is equivalent to the centre frequency used on the scanner. This is typically the frequency of water (4.7 ppm).
+
+<p align="center">
+<img src="images/pints_simulate_laseroptions.png" width="400">
+</p>
+
 ### Automatic Sequence Calibration
+PINTS will automatically calibrate the semi-LASER pulse strengths to ensure a proper 90-degree excitation occurs and that the adiabatic full passage pulses are of sufficient strength that they are operating in the adiabatic domain. Because the exact scanner environment is not replicated in the simulation, the pulse amplitudes that PINTS comes up with may not necessarily match the ones used on the scanner. 
+
+The semi-LASER sequence has several calibration parameters that can be adjusted:
+* **90 Degree SLR Pulse Amplitudes (Minimum/Maximum):** This sets the range of 90-degree pulse strengths that the program will calibrate over.
+* **180 Degree AFP Pulse Amplitudes (Minimum/Maximum):** This sets the range of adiabatic full passage pulse strengths that the program will calibrate over.
+* **Calibration Metabolite:** The amplitude of this metabolite will be measured for to calibrate the pulses.
+
+The calibration occurs as follows:
+1. The sequence is run with an ideal 90 degree pulse while stepping up the pulse strength of the 180 degree AFP pulse. The amplitude of the calibration metabolite is recorded after each iteration of the pulse sequence is run.
+2. The calibration metabolite amplitude vs. the AFP pulse strength is plotted and a sigmoid function is fitted to the curve (green = initial guess, red = final fit). Using the fitted function, an AFP pulse strength from the adiabatic region is chosen.
+3. Using the calibrated AFP pulse strength, the sequence is run while stepping up the pulse strength of the adiabatic half passage pulse. Again, the amplitude of the calibration metabolite is recorded after each iteration of the pulse sequence is run.
+
+<p align="center">
+<img src="images/pints_simulate_180calibrate2.png" width="300">
+</p>
+
+4. The calibration metabolite amplitude vs. the adiabatic half passage pulse strength is plotted and a sigmoid function is fitted to the curve (green = initial guess, red = final fit). Using the fitted function, an AHP pulse strength from the adiabatic region is chosen.
+
+<p align="center">
+<img src="images/pints_simulate_90calibrate2.png" width="300">
+</p>
 
 # Binning Options
 A binning process is used after the simulations are complete to remove degenerate peaks from the output. PINTS uses [the PyGamma Library](https://scion.duhs.duke.edu/vespa/gamma/wiki/PyGamma) as a back end to do the simulations and the transition tables calculated by the GAMMA density matrix simulations frequently contain a large number of transitions caused by degenerate splittings and other processes.
@@ -118,5 +161,9 @@ At the conclusion of each simulation run a routine is called to extract lines fr
 This is easy! Hit the "Confirm Simulation Parameters" button. Some information about the simulation you are about to run will appear in the "Simulation Console." This is your opportunity to tweak any simulation parameters if you wanted. Once you are happy with the options you have, hit the "Run Simulation" button. The program will simulate up to 4 metabolites in parallel.
 
 # Simulation Results
+Simulation results are automatically saved to the `pints/experiments/<pulse sequence>_<date>_<unix time stamp>_TE<echo-time>` folder. In this folder you will find:
+* Two `*.png` files that show your pulse shapes.
+* Two `*.pdf` files that show your calibration results.
+* `console.txt` which contains the Simulation Console output.
+* `<sequence>_sim_results.txt` which contains the results of the simulation. This file can be loaded back into PINTS and be used to generate a FITMAN compatible `*.cst` and `*.ges` files.
 
-_more to come ..._
