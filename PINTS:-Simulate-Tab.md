@@ -70,7 +70,7 @@ The semi-LASER sequence has several pulse sequence parameters that can be adjust
 * **180 Degree AFP Pulse Length:** The length of the adiabatic full passage pulse in microseconds.
 * **RF Offset:** This is equivalent to the centre frequency used on the scanner. This is typically the frequency of water (4.7 ppm).
 
-<p align="centre">
+<p align="center">
 <img src="images/pints_simulate_slaseroptions.png" width="400">
 </p>
 
