@@ -151,7 +151,7 @@ A binning process is used after the simulations are complete to remove degenerat
 At the conclusion of each simulation run a routine is called to extract lines from the transition table. These lines are then normalized using a closed form calculation based on the number of spins. To reduce the number of lines required for display, multiple lines are blended by binning them together based on their PPM locations and phases. The following parameters can be used to customize these procedures:
 
 <p align="center">
-<img src="images/pints_simulate_binningparams.png" width="400">
+<img src="images/pints_simulate_binningparams.png" width="350">
 </p>
 
 * **Peak Search Range, Low/High (PPM):** the range in PPM that is searched for lines from the metabolite simulation.
