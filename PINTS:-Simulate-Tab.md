@@ -47,10 +47,21 @@ The semi-LASER sequence consists of an asymmetric 90-degree SLR-optimized sinc e
 <img src="https://onlinelibrary.wiley.com/cms/asset/c37fff9f-56be-4533-81ed-004d0afd5be8/mfig001.jpg" width="800">
 </p>
 
-### Pulse Shapes ("7 T (297.2 MHz)" is selected)
+### Pulse Shapes (7T)
+If the "7 T (297.2 MHz)" option is selected, the following pulse shapes are used:
+<p align="center">
+<img src="images/pints_simulate_90EXCITE_0.004sec.png">
+<img src="images/pints_simulate_180AFP_0.008sec.png">
+</p>
+The 90-degree excitation pulse is shown on the left and the adiabatic full passage pulse is shown on the right. From top to bottom the real and imaginary parts of the pulse, the amplitude modulation function, and the frequency modulation function are shown, respectively.
 
-### Pulse Shapes ("3 T (123.3 MHz)" is selected)
-
+### Pulse Shapes (3T)
+If the "3 T (123.3 MHz)" option is selected, the following pulse shapes are used:
+<p align="center">
+<img src="images/pints_simulate_90EXCITE_0.00896sec.png">
+<img src="images/pints_simulate_180AFP_0.00896sec.png">
+</p>
+The 90-degree excitation pulse is shown on the left and the adiabatic full passage pulse is shown on the right. From top to bottom the real and imaginary parts of the pulse, the amplitude modulation function, and the frequency modulation function are shown, respectively.
 
 ### Sequence Options
 _more to come ..._
