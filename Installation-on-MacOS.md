@@ -52,7 +52,12 @@ brew install git
 ```
 
 # Obtaining the Software
-1. To keep all the software in one place, it is suggested that you install MAGIQ within an easily locatable folder.
+## Downloading a Specific Version
+You can download a specific version of the software via the "Releases" page (<https://github.com/dwong263/MAGIQ/releases>). Place this source code and extract into an easily locatable folder. This folder will be referred to as the `<Software Folder>` in subsequent instructions.
+
+## Using Git
+You can use git to clone the GitHub repository and obtain the software. This allows you to contribute to the code development and easily pull the latest changes onto your computer.
+1. To keep all the software in one place, it is suggested that you install MAGIQ within an easily locatable folder. This folder will be referred to as the `<Software Folder>` in subsequent instructions.
 2. Navigate to that folder in a Terminal window (`cd <Software Folder>`) and clone the MAGIQ repository:
 ```sh
 git clone https://github.com/dwong263/MAGIQ
