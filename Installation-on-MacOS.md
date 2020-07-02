@@ -1,5 +1,4 @@
 # Installing the Basics
-##
 ## Python
 Since, a specific version of Python is required for PyGAMMA as well as the MATLAB Python Engine, installing Python via pyenv is recommended. Download pyenv from <a href="https://github.com/pyenv/pyenv">here</a>. There are installation instructions on that link, but a summary is provided here.
 
@@ -8,7 +7,7 @@ Since, a specific version of Python is required for PyGAMMA as well as the MATLA
 brew update
 brew install pyenv
 ```
-2. For the latest MacOS operating systems, the Terminal app is running a Zsh shell. Open the file ``~/.zshrc`` in a text editor and ensure the following lines are at the bottom if the file:
+2. Open your shell configuration file (should be `~/.bash_profile` on MacOS) in a text editor and ensure the following lines are at the bottom if the file:
 ```sh
 export PYENV_ROOT="$HOME/.pyenv"
 export PATH="$PYENV_ROOT/bin:$PATH"
@@ -20,9 +19,14 @@ fi
 ```sh
 brew install openssl readline sqlite3 xz zlib
 ```
-4. Download and install Python 3.7.7 by running the following command in Terminal:
+4. Download and install Python 3.7.7 (and Python 2.7.18, which is needed for the FSL installer) by running the following commands in Terminal:
 ```sh
 pyenv install -v 3.7.7
+pyenv install -v 2.7.18
+```
+5. Configure pyenv to use one of these Python versions by default. For example, if you want to use Python 3.7.7 as the default Python version for your system, run the command:
+```sh
+pyenv global 3.7.7
 ```
 
 ## Install IDL
@@ -113,5 +117,60 @@ cp -r <Software Folder>/gamma/pygamma/dist_staging/* $PYENV_ROOT/versions/3.7.7/
 <b>Test the pygamma installation again to ensure it works.</b>
 
 ### FSL
+<b>Prerequisites</b>
 
+The FSL software suite requires the X11 windowing system. Please install <a href="https://www.xquartz.org/">XQuartz</a> before continuing with the FSL installation.
 
+<b>Installing FSL</b>
+
+An FSL installation script is provided with MAGIQ. This is because the default FSL installation script does not detect the operating system correctly. Use the following instructions to run the script
+1. Install `distro` so the operating system is detected correctly.
+```sh
+pip install distro
+```
+2. Set the local python environment to version 2.7.18.
+```sh
+pyenv local 2.7.18
+```
+3. Run the installer. `sudo` or administrative priveleges may be required for this operation.
+```sh
+python fslinstaller.py
+```
+4. Configure your shell by editing the shell configuration file (should be `~/.bash_profile` on MacOS) and adding these lines:
+```sh
+FSLDIR=/usr/local/fsl
+. ${FSLDIR}/etc/fslconf/fsl.sh
+PATH=${FSLDIR}/bin:${PATH}
+export FSLDIR PATH
+```
+
+<b>Checking the Installation</b>
+1. Open a new Terminal window and check that your environment is correct by typing `echo $FSLDIR`.
+2. Check that your path is correct by running an FSL command such as `flirt --version`.
+3. Check that the FSL GUI applications launch normally by running a command such as `fsleyes` or `Bet_gui` or `fsl`.
+
+# Launch MAGIQ
+Your installation is now complete! Close your Terminal window and open a new one. Navigate to the folder containing the MAGIQ files (`<Software Folder>/MAGIQ`) and launch the program with the following commands:
+```sh
+python main.py
+```
+
+You can launch the individual programs of the MAGIQ Software Suite using:
+```sh
+python pints.py
+python apps.py
+python fitman.py
+python spices.py
+python barstool.py
+```
+
+# Special Instructions for the Rodent Version of BARSTOOL
+The "Rodent Version" of BARSTOOL (BARSTOOL-RV) requires MATLAB with the MATLAB Engine API for Python installed, as it relies on a pulse-coupled neural network (<a href="https://ieeexplore.ieee.org/document/5729822">PCNN-3D</a>) implemented in MATLAB for rodent brain extraction.
+1. Download and install <a href="https://www.mathworks.com/products/matlab.html">MATLAB</a>.
+2. In a Terminal window, execute the following commands. You may need `sudo` or administrative privileges to do this.
+```sh
+cd <MATLAB Root Folder>/extern/engines/python
+pyenv local 3.7.7
+python setup.py install
+```
+3. Ensure you have the <a href="https://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image">MATLAB NIFTI tools</a> downloaded and on your MATLAB path.
