@@ -53,7 +53,7 @@ brew install git
 
 # Obtaining the Software
 ## Downloading a Specific Version
-You can download a specific version of the software via the "Releases" page (<https://github.com/dwong263/MAGIQ/releases>). Place this source code and extract into an easily locatable folder. This folder will be referred to as the `<Software Folder>` in subsequent instructions.
+You can download a specific version of the software via the "Releases" page (<https://github.com/dwong263/MAGIQ/releases>). Place this source code into an easily locatable folder and and extract it. This folder will be referred to as the `<Software Folder>` in subsequent instructions.
 
 ## Using Git
 You can use git to clone the GitHub repository and obtain the software. This allows you to contribute to the code development and easily pull the latest changes onto your computer.
@@ -82,11 +82,15 @@ pip install scipy
 ```sh
 pip install matplotlib
 ```
-4. Install <b>NiBabel</b>.
+4. Install <b>pyfftw</b>.
+```sh
+pip install pyfftw
+```
+5. Install <b>NiBabel</b>.
 ```sh
 pip install nibabel
 ```
-5. Install <b>future</b>.
+6. Install <b>future</b>.
 ```sh
 pip install future
 ```
@@ -114,12 +118,12 @@ python setup.py install
 cd gamma/platforms/OSX
 make pytest
 ```
-<b>Note that an import error may occur. It seems that PyGAMMA built under Python 3.7.7 cannot be imported from an *.egg file. To fix this:</b>
+<b>Note that an import error may occur which will cause the tests to fail. This seems to be related to an issue where PyGAMMA built under Python 3.7.7 packages itself as an \*.egg file that cannot be properly imported. To fix this, run the following commands</b>
 ```sh
 mkdir $PYENV_ROOT/versions/3.7.7/lib/python3.7/site-packages/pygamma/
 cp -r <Software Folder>/gamma/pygamma/dist_staging/* $PYENV_ROOT/versions/3.7.7/lib/python3.7/site-packages/pygamma/
 ```
-<b>Test the pygamma installation again to ensure it works.</b>
+<b>Test the pygamma installation again with `make pytest` to ensure it works.</b>
 
 ### FSL
 <b>Prerequisites</b>
@@ -129,13 +133,13 @@ The FSL software suite requires the X11 windowing system. Please install <a href
 <b>Installing FSL</b>
 
 An FSL installation script is provided with MAGIQ. This is because the default FSL installation script does not detect the operating system correctly. Use the following instructions to run the script
-1. Install `distro` so the operating system is detected correctly.
-```sh
-pip install distro
-```
-2. Set the local python environment to version 2.7.18.
+1. Set the local python environment to version 2.7.18.
 ```sh
 pyenv local 2.7.18
+```
+2. Install `distro` so the operating system is detected correctly.
+```sh
+pip install distro
 ```
 3. Run the installer. `sudo` or administrative priveleges may be required for this operation.
 ```sh
@@ -152,7 +156,7 @@ export FSLDIR PATH
 <b>Checking the Installation</b>
 1. Open a new Terminal window and check that your environment is correct by typing `echo $FSLDIR`.
 2. Check that your path is correct by running an FSL command such as `flirt --version`.
-3. Check that the FSL GUI applications launch normally by running a command such as `fsleyes` or `Bet_gui` or `fsl`.
+3. Check that the FSL GUI applications launch normally by running a command such as `fsleyes` or `fsl`.
 
 # Launch MAGIQ
 Your installation is now complete! Close your Terminal window and open a new one. Navigate to the folder containing the MAGIQ files (`<Software Folder>/MAGIQ`) and launch the program with the following commands:
