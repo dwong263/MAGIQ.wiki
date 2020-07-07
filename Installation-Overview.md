@@ -4,10 +4,9 @@ MAGIQ was originally written in Python 2.7, has now been ported to Python 3.7. I
 
 You can find the installation instructions for each operating system below:
 * [Installation Instructions: Windows 10](../wiki/Installation-on-Windows-10)
-* [Installation Instructions: Ubuntu](../wiki/Installation-on-Ubuntu)
 * [Installation Instructions: MacOS](../wiki/Installation-on-MacOS)
 
-It is assumed that you have a basic understanding of how to use and navigate a UNIX terminal.
+It is assumed that you have a basic understanding of how to use and navigate a UNIX and/or command prompt terminal.
 
 Please contact me if you run into any problems, and I will update the installation instructions accordingly.
 
