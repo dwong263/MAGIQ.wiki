@@ -7,7 +7,7 @@ Since, a specific version of Python is required for PyGAMMA as well as the MATLA
 brew update
 brew install pyenv
 ```
-2. Open your shell configuration file (should be `~/.bash_profile` on MacOS) in a text editor and ensure the following lines are at the bottom if the file:
+2. Open your shell configuration file (should be `~/.bash_profile` on older versions of MacOS and `~/.zshrc` on newer versions of MacOS) in a text editor and ensure the following lines are at the bottom if the file:
 ```sh
 export PYENV_ROOT="$HOME/.pyenv"
 export PATH="$PYENV_ROOT/bin:$PATH"
