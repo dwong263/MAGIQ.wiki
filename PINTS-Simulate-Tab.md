@@ -16,6 +16,11 @@ This tab runs simulations of pre-loaded pulse sequences at varying field strengt
   * [semi-LASER (Bruker 9.4T)](#semi-laser-bruker-94t)
     * [Automatic Sequence Calibration](#automatic-sequence-calibration-1)
     * [Glu/Gln Editing Pulse Parameters](#glugln-editing-pulse-parameters)
+  * [LASER (Varian 9.4T)](#laser-varian-94t)
+    * [Automatic Sequence Calibration](#automatic-sequence-calibration-2)
+* [Binning Options](#binning-options)
+* [Running the Simulation](#running-the-simulation)
+* [Simulation Results](#simulation-results)
 
 # Simulation Options
 <p align="center">
