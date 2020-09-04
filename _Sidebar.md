@@ -6,3 +6,5 @@
   <!---* [MacOS](../wiki/Installation-on-MacOS)--->
 * [PINTS](../wiki/PINTS-Overview)
   * [Simulate Tab](../wiki/PINTS-Simulate-Tab)
+  * [Load Experiment Tab](../wiki/PINTS-Load-Experiment-Tab)
+  * [Edit Metabolites Tab](../wiki/PINTS-Edit-Metabolites-Tab)
