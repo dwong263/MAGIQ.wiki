@@ -1,6 +1,6 @@
 # Overview
 <p align="center">
-<img src="images/pints/editmetab.png">
+<img src="images/pints/editmetab.png" width="500">
 </p>
 
 The **Edit Metabolites** tab allows you define the **scaling factor** and the **T<sub>2</sub>** value of each simulated moiety. These values are important for a couple reasons:

@@ -8,3 +8,7 @@
   * [Simulate Tab](../wiki/PINTS-Simulate-Tab)
   * [Load Experiment Tab](../wiki/PINTS-Load-Experiment-Tab)
   * [Edit Metabolites Tab](../wiki/PINTS-Edit-Metabolites-Tab)
+  * [Plot Metabolites Tab](../wiki/PINTS-Plot-Metabolites-Tab)
+  * Export Basis Set -- _This tab is no longer maintained and will be removed in a future release._
+  * [Generate Constraint File](../wiki/PINTS-Generate-CST-File-Tab)
+  * [Generate Guess File](../wiki/PINTS-Generate-GES-File-Tab)
