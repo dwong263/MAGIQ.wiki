@@ -37,6 +37,7 @@ tar -xzvf idl873-mac.tar.gz
 sudo zsh install.sh
 ```
 <b>Notes:</b>
+* If you are using a `bash` terminal, use the command `sudo bash install.sh` instead. Z-shell (`zsh`) is the default shell for newer versions of MacOS.
 * When it asks you for an installation path, simply hit enter to install in the default location.
 * Answer 'n' when you are asked to install ENVI, ENVI Classic help files, ENVI Help files, DICOM Network Services, or when you are asked to run the License Manager. Answer 'y' for all other queries.
 3. Test the IDL installation by running:
@@ -62,7 +63,9 @@ You can use git to clone the GitHub repository and obtain the software. This all
 ```sh
 git clone https://github.com/dwong263/MAGIQ
 ```
-3. Set the local python environment to version 3.7.7.
+
+## Setting the Local Environment
+Set the local python environment to version 3.7.7.
 ```sh
 cd <Software Folder>/MAGIQ
 pyenv local 3.7.7

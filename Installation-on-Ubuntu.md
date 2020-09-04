@@ -1,25 +1,107 @@
-The installation instructions below were tested on a Ubuntu 18.04 machine. It is assumed that you have a basic understanding of how to use and navigate a UNIX terminal.
+Before you begin, ensure your Ubuntu packages are up-to-date by running:
+```sh
+sudo apt update
+sudo apt upgrade
+```
 
-# 1. Installing the Basics
+# Installing the Basics
+## pyenv
+Since a specific version of Python is required for PyGAMMA as well as the MATLAB Python Engine, installing and managing different versions of Python via `pyenv` is recommended. Download pyenv from <a href="https://github.com/pyenv/pyenv">here</a>. There are installation instructions on that link, but a summary is provided here for **installing `pyenv` into a shared location.**
+
+1. First install required dependencies for compiling and installing Python.
+```sh
+sudo apt-get install -y build-essential libssl-dev zlib1g-dev libbz2-dev \
+libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
+xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
+```
+2. Install `pyenv` into a shared location.
+```sh
+cd /opt/pyenv/
+sudo git clone git://github.com/yyuu/pyenv.git pyenv
+```
+3. Add the following lines to the end of `~/.profile`.
+```sh
+export PYENV_ROOT=/opt/pyenv/
+export PATH="$PYENV_ROOT/bin:$PATH"
+if command -v pyenv 1>/dev/null 2>&1; then
+        eval "$(pyenv init - --no-rehash)"
+fi
+```
+4. Add the following lines to the end of `/root/.profile`. _You may need administrative priveleges to complete this action._
+```sh
+export PYENV_ROOT=/opt/pyenv/
+export PATH="$PYENV_ROOT/bin:$PATH"
+if command -v pyenv 1>/dev/null 2>&1; then
+        eval "$(pyenv init -)"
+fi
+```
+5. Add `/opt/pyenv/shims` and `/opt/pyenv/bin` to the `secure_path` variable in the `/etc/sudoers` file. _You may need administrative priveleges to complete this action._
+```sh
+secure_path = /opt/pyenv/shims:/sbin:/bin:/usr/sbin:/usr/bin:/opt/pyenv/bin
+```
 ## Python
-Open a Ubuntu terminal and check your version of Python. Check by typing:
+Python 3.7.7 is required as PyGAMMA does not yet support Python 3.8. Python 2.7.18 is also required as the installation script for FSL does not yet support Python 3. To install both these versions of python on your Ubuntu machine, use the following commands:
+```sh
+sudo -i pyenv install -v 3.7.7
+sudo -i pyenv install -v 2.7.18
 ```
-python -V
-```
-Python 2.7 should already be installed and should be the default version of python (Ubuntu 16.04). _There are plans update MAGIQ to Python 3.x in the near future._
-
-## pip
-All python libraries will be installed using `pip`. Install and upgrade pip by typing the following commands in the terminal:
-```
-sudo apt install python-pip
-sudo pip install --upgrade pip
+To set the default version of Python to be 3.7.7 on your machine, type:
+```sh
+sudo -i pyenv global 3.7.7
 ```
 
-## git
-To download code from Github, you will need `git`. Install `git` using the following commands:
+
+# Obtaining the Software
+## Downloading a Specific Version
+You can download a specific version of the software via the "Releases" page (<https://github.com/dwong263/MAGIQ/releases>). Place this source code into an easily locatable folder and and extract it. This folder will be referred to as the <Software Folder> in subsequent instructions.
+
+## Using Git
+You can use git to clone the GitHub repository and obtain the software. This allows you to contribute to the code development and easily pull the latest changes onto your computer.
+
+1. To keep all the software in one place, it is suggested that you install MAGIQ within an easily locatable folder. This folder will be referred to as the <Software Folder> in subsequent instructions.
+2. Navigate to that folder in a Terminal window (cd <Software Folder>) and clone the MAGIQ repository:
+```sh
+git clone https://github.com/dwong263/MAGIQ
 ```
-sudo apt install git
+
+## Setting the Environment
+Set the local python environment to version 3.7.7.
+```sh
+cd <Software Folder>/MAGIQ
+pyenv local 3.7.7
 ```
+
+
+
+
+
+
+
+
+
+
+
+## Installing IDL
+1. From the <a href="https://harrisgeospatial.flexnetoperations.com/control/xlsv/home">L3Harris Geospatial Download and License Center</a>, download the command line installer for Linux (IDL 8.7.3 for Linux (command line installer)).
+2. In a terminal window, navigate to the download folder, extract the archive, and run the installation script.
+```sh
+tar -xzvf idl873-mac.tar.gz
+sudo bash install.sh
+```
+3. Follow the prompts to install IDL.
+
+**Notes:**
+
+* When it asks you for an installation path, simply hit enter to install in the default location.
+* Answer 'n' when you are asked to install ENVI, ENVI Classic help files, ENVI Help files, DICOM Network Services, or when you are asked to run the License Manager. Answer 'y' for all other queries.
+
+4. Test the IDL installation by running:
+```sh
+idl -vm
+```
+
+A splash screen should pop up after running this command. Hit "Ok" on the splash screen and another dialog box should pop up asking you to select an IDL save file. If this happens, the IDL virtual machine was installed correctly. You can close the dialog box.
+
 
 # 2. Obtaining the Software
 ## Make a Folder for Your Software

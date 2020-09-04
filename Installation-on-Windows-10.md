@@ -22,23 +22,23 @@ FSL requires the X11 windowing system. VcXsrv is an XWindows server that will pr
 
 To launch VcXsrv, search for "XLaunch" in the Windows Start Menu. 
 <p align="center">
-<img src="images/installation_w10_xlaunch.png" width="350" alt="XLaunch">
+<img src="images/installation/installation_w10_xlaunch.png" width="350" alt="XLaunch">
 </p>
 
 Use the following settings:
 * Select _Multiple Windows_ in the "Display Settings" window and specify **0** for the "Display number".
 <p align="center">
-<img src="images/installation_w10_vcxsrv_dsiplay-settings.png" width="350" alt="VcXsrv Display Settings">
+<img src="images/installation/installation_w10_vcxsrv_dsiplay-settings.png" width="350" alt="VcXsrv Display Settings">
 </p>
 
 * Select the _Start no client_ option in the "Client startup" window.
 <p align="center">
-<img src="images/installation_w10_vcxsrv_client-startup.png" width="350" alt="VcXsrv Client Startup">
+<img src="images/installation/installation_w10_vcxsrv_client-startup.png" width="350" alt="VcXsrv Client Startup">
 </p>
 
 * **Uncheck** _Native opengl_ in the "Extra settings" window.
 <p align="center">
-<img src="images/installation_w10_vcxsrv_extra-settings.png" width="350" alt="VcXsrv Extra Settings">
+<img src="images/installation/installation_w10_vcxsrv_extra-settings.png" width="350" alt="VcXsrv Extra Settings">
 </p>
 
 Hit the "Finish" button in the "Finish configuration" window to launch VcXsrv.
@@ -102,7 +102,7 @@ Next, add IDL to the Windows PATH.
 3. Click the "New" button and input `C:\Program Files\Harris\IDL87\bin\bin.x86_64\` to add IDL to the windows path.
 
 <p align="center">
-<img src="images/installation_w10_add-idl-path.png" width="800">
+<img src="images/installation/installation_w10_add-idl-path.png" width="800">
 </p>
 
 **Test the IDL Installation**
@@ -175,7 +175,7 @@ Install Visual Studio 2019 from <a href="https://visualstudio.microsoft.com/vs/"
 3. Double check that `python.exe` and `swig.exe` are both added to your Windows PATH variable.
 4. Start the build by right clicking `gamma` in the _Solution Explorer_ and click build.
 <p align="center">
-<img src="images/installation_w10_vis-studio.png" width="600">
+<img src="images/installation/installation_w10_vis-studio.png" width="600">
 </p>
 
 **Installing PyGAMMA**
