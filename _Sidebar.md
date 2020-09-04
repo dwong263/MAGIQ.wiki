@@ -16,5 +16,8 @@
 * [FITMAN User Guide](../wiki/FITMAN-Overview)
   * 1 &nbsp; Practical Short TE <sup>1</sup>H MRS
     * 1.1 &nbsp; [Summation of FIDs](../wiki/FITMAN-Chapter-1.1)
-    * 1.2 &nbsp; [Preprocessing Lineshape Correction](../wiki/FITMAN-Chapter-2.2)
+    * 1.2 &nbsp; [Preprocessing Lineshape Correction](../wiki/FITMAN-Chapter-1.2)
+    * 1.3 &nbsp; [Macromolecule Removal](../wiki/FITMAN-Chapter-1.3)
+    * 1.4 &nbsp; [Water Removal](../wiki/FITMAN-Chapter-1.4)
+    * 1.5 &nbsp; [Fitting Spectra](../wiki/FITMAN-Chapter-1.5)
   * 2 &nbsp;&nbsp; fitMAN Spectral Fitting

@@ -19,3 +19,6 @@ The **FITMAN User Guide** is divided into two chapters.
 * Chapter 1: Practical Short Echo-Time <sup>1</sup>H MR Spectroscopy: A Method of Data Acquisition and Analysis
   * [Summation of FIDs](../wiki/FITMAN-Chapter-1.1)
   * [Preprocessing Lineshape Correction](../wiki/FITMAN-Chapter-1.2)
+  * [Macromolecule Removal](../wiki/FITMAN-Chapter-1.3)
+  * [Water Removal](../wiki/FITMAN-Chapter-1.4)
+  * [Fitting Spectra](../wiki/FITMAN-Chapter-1.5)

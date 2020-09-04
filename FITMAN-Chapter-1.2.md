@@ -93,7 +93,7 @@ Usage:
 In the fitMAN Suite, select: `File > Convert Raw Data`
 
 <p align="center">
-<img src="ch1.2_convertrawdata.png">
+<img src="images/fitman/ch1.2_convertrawdata.png" width="600">
 </p>
 
 1) Select output file name
