@@ -9,12 +9,12 @@
   * [Load Experiment Tab](../wiki/PINTS-Load-Experiment-Tab)
   * [Edit Metabolites Tab](../wiki/PINTS-Edit-Metabolites-Tab)
   * [Plot Metabolites Tab](../wiki/PINTS-Plot-Metabolites-Tab)
-  * Export Basis Set -- _This tab is no longer maintained and will be removed in a future release._
+  * Export Basis Set
   * [Generate Constraint File](../wiki/PINTS-Generate-CST-File-Tab)
   * [Generate Guess File](../wiki/PINTS-Generate-GES-File-Tab)
 * [APPS User Guide](../wiki/APPS-Overview)
 * [FITMAN User Guide](../wiki/FITMAN-Overview)
-  * 1 &nbsp;&nbsp; Practical Short TE <sup>1</sup>H MRS
-    * 1.1 &nbsp;&nbsp; [Summation of FIDs](../wiki/FITMAN-Chapter-1.1)
-    * 1.2 &nbsp;&nbsp; 
+  * 1 &nbsp; Practical Short TE <sup>1</sup>H MRS
+    * 1.1 &nbsp; [Summation of FIDs](../wiki/FITMAN-Chapter-1.1)
+    * 1.2 &nbsp; [Preprocessing Lineshape Correction](../wiki/FITMAN-Chapter-2.2)
   * 2 &nbsp;&nbsp; fitMAN Spectral Fitting
