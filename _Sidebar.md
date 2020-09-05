@@ -21,3 +21,10 @@
     * 1.4 &nbsp; [Water Removal](../wiki/FITMAN-Chapter-1.4)
     * 1.5 &nbsp; [Fitting Spectra](../wiki/FITMAN-Chapter-1.5)
   * 2 &nbsp;&nbsp; fitMAN Spectral Fitting
+    * 2.1 &nbsp; [Mathematical Model](../wiki/FITMAN-Chapter-2.1)
+    * 2.2 &nbsp; [`*.dat` Format](../wiki/FITMAN-Chapter-2.2)
+    * 2.3 &nbsp; [`*.ges` Format](../wiki/FITMAN-Chapter-2.3)
+    * 2.4 &nbsp; [`*.cst` Format](../wiki/FITMAN-Chapter-2.4)
+    * 2.5 &nbsp; [`*.out` Format](../wiki/FITMAN-Chapter-2.5)
+    * 2.6 &nbsp; [Fitting Data](../wiki/FITMAN-Chapter-2.6)
+    * 2.7 &nbsp; [Further Reading](../wiki/FITMAN-Chapter-2.7)
