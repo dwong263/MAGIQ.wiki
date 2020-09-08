@@ -10,8 +10,8 @@
   * [Edit Metabolites Tab](../wiki/PINTS-Edit-Metabolites-Tab)
   * [Plot Metabolites Tab](../wiki/PINTS-Plot-Metabolites-Tab)
   * Export Basis Set
-  * [Generate Constraint File](../wiki/PINTS-Generate-CST-File-Tab)
-  * [Generate Guess File](../wiki/PINTS-Generate-GES-File-Tab)
+  * [Generate Constraint File](../wiki/PINTS-Generate-.cst-File-Tab)
+  * [Generate Guess File](../wiki/PINTS-Generate-.ges-File-Tab)
 * [APPS User Guide](../wiki/APPS-Overview)
 * [FITMAN User Guide](../wiki/FITMAN-Overview)
   * 1 &nbsp; Practical Short TE <sup>1</sup>H MRS

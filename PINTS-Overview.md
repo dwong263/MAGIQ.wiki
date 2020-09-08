@@ -21,6 +21,6 @@ Instructions for each tab are given below:
 * [Load Experiment](../wiki/PINTS-Load-Experiment-Tab)
 * [Edit Metabolites](../wiki/PINTS-Edit-Metabolites-Tab)
 * [Plot Metabolites](../wiki/PINTS-Plot-Metabolites-Tab)
-* Export Basis Set -- _This tab is no longer maintained and will be removed in a future release._
-* [Generate Constraint File](../wiki/PINTS-Generate-CST-File-Tab)
-* [Generate Guess File](../wiki/PINTS-Generate-GES-File-Tab)
+* Export Basis Set (_This tab is no longer maintained and will be removed in a future release._)
+* [Generate Constraint File](../wiki/PINTS-Generate-.cst-File-Tab)
+* [Generate Guess File](../wiki/PINTS-Generate-.ges-File-Tab)
