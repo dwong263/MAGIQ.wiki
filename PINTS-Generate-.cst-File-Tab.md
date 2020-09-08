@@ -160,7 +160,12 @@ There are some linewidth options that you can modify:
 
 2. If the **Link all linewidths** box is checked, **_one_** linewidth parameter is assigned to all of the peaks in the constraint file. If the box is not checked, each *metabolite* is assigned a unique linewidth parameter.
 
-3. If the **Link lipid linewidth** box is checked, **_one_** linewidth parameter is assigned to all of the lipid lineshapes in the constraint file.<br><center><img src="images/pints/gencst_linklip.png"></center><br>
+3. If the **Link lipid linewidth** box is checked, **_one_** linewidth parameter is assigned to all of the lipid lineshapes in the constraint file.
+
+<p align="center">
+<img src="images/pints/gencst_linklip.png" width="500">
+</p>
+
 If the box is not checked, each lipid lineshape receives a unique linewidth parameter.
 **<u>IMPORTANT:</u> Do not check this box if macromolecules were not included in the simulation experiment.**
 
