@@ -4,8 +4,7 @@ The "Generate Constraint File" Tab allows you generate a fitMANSuite compatible 
 Before you use this tab, ensure that you have [loaded an experiment](../wiki/PINTS-Load-Experiment-Tab) and that you have [properly specified the amplitudes and T<sub>2</sub> values](../wiki/PINTs-Edit-Metabolites-Tab).
 
 <p align="center">
-<img src="images/pints/gencst_overview.png" width="800"
->
+<img src="images/pints/gencst_overview.png">
 </p>
 
 The "Generate Constraint File" Tab is organized as follows:
@@ -166,8 +165,7 @@ There are some linewidth options that you can modify:
 <img src="images/pints/gencst_linklip.png" width="500">
 </p>
 
-If the box is not checked, each lipid lineshape receives a unique linewidth parameter.
-**<u>IMPORTANT:</u> Do not check this box if macromolecules were not included in the simulation experiment.**
+If the box is not checked, each lipid lineshape receives a unique linewidth parameter.<br>**<u>IMPORTANT:</u> Do not check this box if macromolecules were not included in the simulation experiment.**
 
 ## Fit NAA Multiplets Separately
 *This is a legacy option. Not recommended for use.*
