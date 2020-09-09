@@ -12,6 +12,10 @@ The "Generate Guess File" Tab is organized as follows:
   * The first panel allows you to load in an acquired [fitMANSuite *.dat file](../wiki/Chapter-2.2)
   * The second panel allows you modify global guess file parameters and to plot the guess file to visualize what it looks like.
   * The third panel allows the user to generate and save the guess file.
+  <p align="center">
+  <img src="images/pints/genges_plot.png" width="800">
+  </p>
+
 * On the right-hand side, there is one panel where the preliminary guess and the acquired data are plotted.
 
 # Loading a `*.dat` File
