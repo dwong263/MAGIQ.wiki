@@ -1,7 +1,7 @@
 # Overview
 The "Generate Constraint File" Tab allows you generate a fitMANSuite compatible constraint file from a PINTS Simulation Experiment.  See [here](../wiki/FITMAN-Chapter-2.4) for more details about how a constraint file is structured.
 
-Before you use this tab, ensure that you have [loaded an experiment](../wiki/PINTS-Load-Experiment-Tab) and that you have [properly specified the amplitudes and T<sub>2</sub> values](../wiki/PINTs-Edit-Metabolites-Tab).
+Before you use this tab, ensure that you have [loaded an experiment](../wiki/PINTS-Load-Experiment-Tab) and that you have [properly specified the amplitudes and T<sub>2</sub> values](../wiki/PINTS-Edit-Metabolites-Tab).
 
 <p align="center">
 <img src="images/pints/gencst_overview.png">
@@ -169,6 +169,7 @@ If the box is not checked, each lipid lineshape receives a unique linewidth para
 
 ## Fit NAA Multiplets Separately
 *This is a legacy option. Not recommended for use.*
+
 Checking this box will force `naa_aspartate` to have a different amplitude parameter than `naa_acetyl`. You can now achieve this by setting different T<sub>2</sub> values for `naa_aspartate` and `naa_acetyl` as described [above](#metabolite-moieites-with-different-Tsub2sub-values).
 
 # Saving and Applying Constraints
