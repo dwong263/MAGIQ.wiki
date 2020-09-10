@@ -16,6 +16,9 @@
 * [Generate Guess File](../wiki/PINTS-Generate-.ges-File-Tab)
 
 [APPS User Guide](../wiki/APPS-Overview)
+* [Bruker File Conversion Tab](../wiki/APPS-Bruker-File-Conversion)
+* [Water Removal Tab](../wiki/APPS-Water-Removal)
+* [Macromolecule Removal Tab](../wiki/APS-MM-Removal)
 
 [FITMAN User Guide](../wiki/FITMAN-Overview)
 * 1 &nbsp; Practical Short TE <sup>1</sup>H MRS
