@@ -70,14 +70,14 @@ The number of "QUALITY points" specifies the "cut-off" point for the QUECC proce
 
 **Beware**: This definition of the number of "QUALITY points" is different than the definition used by fitMAN. In fitMAN, the number of "QUALITY points" is equal to the number of Real + Imaginary points of the complex time-series on which you want to apply QUALITY. Thus, "200" in APPS is the same as "400" in fitMAN.
 
-One problem with this is that a sharp transition often occurs at the junction where QUALITY ends and ECC begins. To mitigate this problem, APPS automatically applies an exponential filter is applied to the QUALITY processed portion of the signal such that the last QUALITY processed point has the same amplitude as the the first ECC processed point.
+One problem with this is that a sharp transition often occurs at the junction where QUALITY ends and ECC begins. To mitigate this problem, APPS automatically applies an exponential filter to the QUALITY processed portion of the signal such that the last QUALITY processed point has the same amplitude as the the first ECC processed point.
 
 
 ## Baseline Correction
 This corrects for any DC offset present in the acquired spectroscopy signals. In APPS, this is implemented as follows:
 1. The mean of the last eighth of the spectroscopy signal is calculated.
 2. This value is subtracted from the entire spectroscopy signal.
-3. 
+
 Include a baseline correction during conversion by selecting the "Baseline Correction: Yes" option.
 
 <p align="center">
