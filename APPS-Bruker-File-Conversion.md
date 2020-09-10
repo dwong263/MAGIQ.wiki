@@ -86,9 +86,9 @@ Include a baseline correction during conversion by selecting the "Baseline Corre
 
 # Run Conversion
 Run the conversion by hitting the **Run Conversion** button. After the conversion happens successfully, the following occurs, the raw, uncorrected and the the corrected metabolite signals are plotted in the panel on the right. In the `/converted` folder, you will find:
-* A corrected water suppressed signal (`*.dat` format)
-* A corrected water unsuppressed signal (`*.dat` format)
-* The raw, uncorrected water suppressed and unsuppressed signals (`*.dat` format)
+* A corrected water suppressed signal ([`*.dat` format](../wiki/FITMAN-Chapter-2.2))
+* A corrected water unsuppressed signal ([`*.dat` format](../wiki/FITMAN-Chapter-2.2))
+* The raw, uncorrected water suppressed and unsuppressed signals ([`*.dat` format](../wiki/FITMAN-Chapter-2.2))
 
 <p align="center">
 <img src="images/apps/convert_results.png">
