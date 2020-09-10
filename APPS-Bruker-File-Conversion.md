@@ -57,14 +57,14 @@ Select the "QUALITY" button to use QUALITY processing.
 
 <p align="center">
 <img src="images/apps/convert_quality.png">
-</p
+</p>
 
 ## Combined QUALITY and ECC (QUECC)
 To use QUECC processing, you must select the "QUECC" button and specify the number of "QUALITY points".
 
 <p align="center">
 <img src="images/apps/convert_quecc.png">
-</p
+</p>
 
 The number of "QUALITY points" specifies the "cut-off" point for the QUECC processing. It is the sample number of the complex time-series at which you want to cut-off the QUALITY correction and begin the ECC correction. For example, if you specify 200 "QUALITY points", you are telling APPS to stop QUALITY at sample number 200, and start ECC from sample 200 onwards. 
 
