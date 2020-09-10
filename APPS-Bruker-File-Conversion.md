@@ -85,17 +85,23 @@ Include a baseline correction during conversion by selecting the "Baseline Corre
 </p>
 
 # Run Conversion
-Run the conversion by hitting the **Run Conversion** button. After the conversion happens successfully, the following occurs, the raw, uncorrected and the the corrected metabolite signals are plotted in the panel on the right. In the `/converted` folder, you will find:
-* A corrected water suppressed signal ([`*.dat` format](../wiki/FITMAN-Chapter-2.2))
-* A corrected water unsuppressed signal ([`*.dat` format](../wiki/FITMAN-Chapter-2.2))
-* The raw, uncorrected water suppressed and unsuppressed signals ([`*.dat` format](../wiki/FITMAN-Chapter-2.2))
+Run the conversion by hitting the **Run Conversion** button. After the conversion happens successfully, the raw, uncorrected and the the corrected metabolite signals are plotted in the panel on the right. In the lower panel, you'll find a list of some of the automatically parsed parameters, which you can copy or paste into a document for future reference. You can also find these parameters in the `method` file located in the folder containing the acquisition.
+
+<p align="center">
+<img src="images/apps/convert_params.png">
+</p>
+
+The converted files are found in the `/converted` folder. You will see files containing the ...
+* ... corrected water suppressed signal ([`*.dat` format](../wiki/FITMAN-Chapter-2.2)),
+* ... corrected water unsuppressed signal ([`*.dat` format](../wiki/FITMAN-Chapter-2.2)),
+* and the raw, uncorrected water suppressed and unsuppressed signals ([`*.dat` format](../wiki/FITMAN-Chapter-2.2)).
 
 <p align="center">
 <img src="images/apps/convert_results.png">
 </p>
 
-The naming of the `*.dat` files contaiing the corrected signals tell you what post-processing options were used. In the above example, `corr_sup_bc_quecc200.dat` means that this is the corrected (`corr`), water suppressed signal (`sup`), with baseline correction (`bc`), and QUECC correction using 200 QUALITY points (`quecc200`).
+The naming of the `*.dat` files containing the corrected signals tell you what post-processing options were used. In the above example, `corr_sup_bc_quecc200.dat` means that this is the corrected (`corr`), water suppressed signal (`sup`), with baseline correction (`bc`), and QUECC correction using 200 QUALITY points (`quecc200`).
 
 ## Notes on Conversion Using APPS
 * The file conversion process automatically calculates a "Scale Factor" that scales the resulting signal such that the first point of the free-induction decay signal lies between 0 and 1. It is not yet possible to edit the **Scale Factor** value in the *Post-Processing* panel.
-* The file conversion process reads in the acquisition parameters and applies an automatic time delay parameter based on those parameters. It is not yet possible to edit the **Time Delay** value in the *Post-Processing* panel. 
+* The file conversion process reads in the acquisition parameters and applies an automatic time delay parameter based on those parameters. It is not yet possible to edit the **Time Delay** value in the *Post-Processing* panel.
