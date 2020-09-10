@@ -109,19 +109,19 @@ The amplitudes in the group will be defined as follows:
 * The first listed moiety in the group (`naag_acetyl`) has an amplitude of 
 
 <p align="center">
-<img src="https://latex.codecogs.com/gif.latex?\text{\{ANaag\}} = A_{\text{naag\_acetyl}}\times 0.0518518519 \times e^{-TE/0.2943}"> 
+<img src="https://latex.codecogs.com/svg.latex?\text{\{ANaag\}} = A_{\text{naag\_acetyl}}\times 0.0518518519 \times e^{-TE/0.2943}"> 
 </p>
 
 * The second listed moiety in the group will have an amplitude of 
 
 <p align="center">
-<img src="https://latex.codecogs.com/gif.latex?\frac{A_{\text{naag\_aspartyl}} \times 0.0518518519 \times e^{-TE/0.148}}{A_{\text{naag\_acetyl}} \times 0.0518518519 \times e^{-TE/0.2943}}">
+<img src="https://latex.codecogs.com/svg.latex?\frac{A_{\text{naag\_aspartyl}} \times 0.0518518519 \times e^{-TE/0.148}}{A_{\text{naag\_acetyl}} \times 0.0518518519 \times e^{-TE/0.2943}}">
 </p>
 
 * The third listed moiety in the group will have an amplitude of
 
 <p align="center">
-<img src="https://latex.codecogs.com/gif.latex?\frac{A_{\text{naag\_glutamate}} \times 0.0518518519 \times e^{-TE/0.148}}{A_{\text{naag\_acetyl}} \times 0.0518518519 \times e^{-TE/0.2943}}">
+<img src="https://latex.codecogs.com/svg.latex?\frac{A_{\text{naag\_glutamate}} \times 0.0518518519 \times e^{-TE/0.148}}{A_{\text{naag\_acetyl}} \times 0.0518518519 \times e^{-TE/0.2943}}">
 </p>
 
 Simply put, the relative ratio of amplitudes between these three moieties will depend on both the ratio between the scaling factors and the ratio between the amount of relaxation of these three moieties.

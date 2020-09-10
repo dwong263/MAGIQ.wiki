@@ -31,6 +31,14 @@ PINTS is a program used to generate simulated semi-LASER and LASER <sup>1</sup>H
 
 See the [PINTS User Guide](../wiki/PINTS-Overview) for usage instructions.
 
+## APPS (Assorted Pre-Processing Tools)
+APPS is a program used to perform a variety of signal processing steps before you fit MR spectra collected *in-vivo*. Some things that can be done include:
+* Converting spectroscopy files generated from Bruker scanners into a FITMAN compatible `*.dat` format
+* Removal of residual water signal from the *in-vivo* spectrum
+* Subtraction of a macromolecule spectrum from the full (metabolite + macromolecule) spectrum acquired during an interleaved acquisition.
+
+See the [APPS User Guide](../wiki/APPS-Overview) for usage instructions.
+
 ## FITMAN
 FITMAN is a program used to post-process and fit MR spectra collected in-vivo. With FITMAN, you can:
 * read and convert spectroscopy files generated from GE, SIEMENS, and VARIAN scanners
