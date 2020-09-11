@@ -35,3 +35,5 @@
   * 2.5 &nbsp; [`*.out` Format](../wiki/FITMAN-Chapter-2.5)
   * 2.6 &nbsp; [Fitting Data](../wiki/FITMAN-Chapter-2.6)
   * 2.7 &nbsp; [Further Reading](../wiki/FITMAN-Chapter-2.7)
+  
+[SPICeS User Guide](../wiki/SPICeS-User-Guide)
