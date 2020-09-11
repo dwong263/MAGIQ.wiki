@@ -21,7 +21,6 @@ Hit the **Browse** button, navigate to the `*.dat` file you wish to process, and
 <img src="images/apps/wr_hsvd.png">
 </p>
 
-
 The next step is to specify the Hankel singular value decomposition (HSVD) parameters. APPS uses HSVD to model the residual water signal. The residual water signal is then removed by subtracting this model from the spectroscopy data.
 
 The parameters of the HSVD are as follows:
@@ -48,7 +47,7 @@ Second, the results of the HSVD are displayed in the lower panel. This gives you
 </p>
 
 # Saving the Results
-Please note that these results are not saved to file until you hit the **Save Water Removal Result** button. Once you hit the button, a `.dat` file with the `_wr` suffix is saved in the same location as the spectroscopy data file you had loaded in.
+Please note that these results are not saved to file until you hit the **Save Water Removal Result** button. Once you hit the button, a `.dat` file with the `_wr` suffix containing the water removed signal is saved in the same location as the spectroscopy data file you had loaded in.
 
 <p align="center">
 <img src="images/apps/wr_resultfile.png">

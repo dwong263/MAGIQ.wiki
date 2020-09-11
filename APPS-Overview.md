@@ -13,4 +13,4 @@ APPS is organized in a tabbed format.
 Instructions for each tab are given below:
 * [Bruker File Conversion](../wiki/APPS-Bruker-File-Conversion)
 * [Water Removal](../wiki/APPS-Water-Removal)
-* [Macromolecule Removal](../wiki/APS-MM-Removal)
+* [Macromolecule Removal](../wiki/APPS-Macromolecule-Removal)
