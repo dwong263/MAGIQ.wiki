@@ -18,7 +18,7 @@ Once the file has been loaded, you'll notice that the list of *Available Metabol
 To plot your data, simply hit the **Plot** button at the bottom of the user interface. The blue line is the data, the orange is the fitted model, and the green line is the residual.
 
 <p align="center">
-<img src="images/spices/plot.png">
+<img src="images/spices/plot.png" width ="600">
 </p>
 
 ## Defining Visualization Groups
@@ -37,13 +37,13 @@ NAA+Cr, naa_acetyl, naa_aspartate, creatine_N(CH3), creatine_X;
 The resulting plot will be:
 
 <p align="center">
-<img src="images/spices/plot_visgroup.png">
+<img src="images/spices/plot_visgroup.png" width ="600">
 </p>
 
 You can define multiple groups to visualize multiple components of the model at the same time:
 
 <p align="center">
-<img src="images/spices/plot_visgroupall.png">
+<img src="images/spices/plot_visgroupall.png" width ="600">
 </p>
 
 In this example, the following visualization groups were defined:
@@ -77,26 +77,48 @@ There are several plotting parameters that can be adjusted. Note that these para
 |:----------|:------------|
 | `VSHIFT`  | Changing `VSHIFT` changes the amount of vertical space between model components |
 | `HSHIFT`  | Changing `HSHIFT` changes the amount of relative horizontal shift between the fitted model (orange) and the acquired data (blue) |
-| `FT1`     | `FT1` is the number of sample points at the beginning of the free induction decay to skip. Skipping points at the beginning of the free induction decay allows to apply a first order phase shift correction. See more details [below](#FT1). |
+| `FT1`     | `FT1` is the number of sample points at the beginning of the free induction decay to skip. Skipping points at the beginning of the free induction decay allows to apply a first order phase shift correction. See more details [below](#more-about-the-ft1-parameter). |
 | `sfactor` | Changing `sfactor` shifts the fitted model, the model components, and the acquired data along the frequency axis. A positive value shifts the spectrum to the left while a negative value shifts the spectrum to the right. |
 | `pfactor` | Changing `pfactor` applies a zero order phase correction. |
 | `lb`      | `lb` specifies the damping factor of an exponential filter applied to the visualization. An `lb` value of `0` means that no exponential filter is applied. |
 
 ### More About the `FT1` Parameter
+
+#### Using `FT1` to Correct First-Order Phase
 Suppose you have some data that looks like this:
 
 <p align="center">
-<img src="images/spices/plot_ft1_0.png">
+<img src="images/spices/plot_ft1_0.png" width ="600">
 </p>
 
-This data has a first-order phase (i.e. a phase that depends on frequency linearly), a result of the acquisition gradient turning on slightly before the center of the stimulated echo. To visualize the data nicely, you can remove the points at the beginning of the signal, such that the first point of the signal is now the center of the stimulated echo. The number of points you want to remove is the number you type in the `FT1` field. Thus, the `FT1` value is the number of sample points at the beginning of the free induction decay signal to skip before plotting the data.
+This data has a first-order phase (i.e. a phase that depends on frequency linearly), a result of the acquisition gradient turning on slightly before the center of the stimulated echo. To visualize the data nicely, you can remove the points at the beginning of the signal, such that the first point of the signal is now the center of the stimulated echo. 
+
+To do this, ensure that the *Extrapolate to Zero* checkbox is **_<u>not</u>_** checked, and type the number of points you want to remove in the `FT1` field.
 
 Here is the data again with an `FT1` value of `3`:
 
 <p align="center">
-<img src="images/spices/plot_ft1_3.png">
+<img src="images/spices/plot_ft1_3.png" width ="600">
 </p>
 
+#### Using `FT1` to Correct Baseline Distortion
+Suppose you have some data that looks like this:
+
+<p align="center">
+<img src="images/spices/plot_ft1_extrap0.png" width="600">
+</p>
+
+Notice in this plot that the acquired data as a little bit of a baseline distortion, causing the fitted model and the data not to line up properly in the visualization.
+
+To fix this, specify an `FT1` value and ensure that the *Extrapolate to Zero* checkbox is checked. When plotting, SPICeS will now take replace `FT1` number of points at the beginning of the acquired data signal with the corresponding points from the fitted model signal. For example, if `FT1` had the value `3`, the first three points of the acquired data signal would be replaced with the first three points of the fitted model signal prior to plotting.
+
+Here is the data again with an `FT1` value of `6` and *Extrapolate to Zero* checked:
+
+<p align="center">
+<img src="images/spices/plot_ft1_extrap6.png" width="600">
+</p>
+
+### Other Parameters
 The other parameters that are just for your information and cannot be adjusted. These include:
 
 | Parameter | Description |
