@@ -72,8 +72,8 @@ See the [BARSTOOL User Guide](../wiki/BARSTOOL-Overview) for usage instructions.
 BARSTOOL-RV is a version of the BARSTOOL program that works specifically for rodent spectroscopy data. With this program, you can:
 * calculate metabolite ratios
 * calculate metabolite Cram&eacute;r-R&aacute;o lower bounds
-* calculate metabolite concentrations* 
-* perform brain extraction and tissue/CSF segmentation on anatomical images via a graphical interface to PCNN3D
+* calculate metabolite concentrations
+* perform brain extraction and tissue/CSF segmentation on anatomical images via a graphical interface to PCNN3D and RATS
 * save results to a Microsoft Excel readable file
 
 See the [BARSTOOL-RV User Guide](../wiki/BARSTOOLRV-Overview) for usage instructions.

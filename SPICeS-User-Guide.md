@@ -131,5 +131,5 @@ The other parameters that are just for your information and cannot be adjusted. 
 To save the visualization, click the Floppy Disk <img src="images/spices/plot_save.png" width="25"> icon. You can save the visualization in a variety of formats, including the `*.eps` and `*.svg` vector formats which can be edited in programs such as [Inkscape](https://inkscape.org/) or [Canvas](https://www.canvasgfx.com/).
 
 <p align="center">
-<img src="images/spices/plot_save_2.png">
+<img src="images/spices/plot_save_2.png" width="600">
 </p>
