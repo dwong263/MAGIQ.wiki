@@ -37,3 +37,10 @@
   * 2.7 &nbsp; [Further Reading](../wiki/FITMAN-Chapter-2.7)
   
 [SPICeS User Guide](../wiki/SPICeS-User-Guide)
+
+[BARSTOOL User Guide](../wiki/BARSTOOL-Overview)
+* [Amplitudes / CRLBs Tab](../wiki/BARSTOOL-Amplitudes-and-CRLBs)
+
+Background Information
+* [Absolute Metabolite Quantification Using an Internal Water Reference](../wiki/Absolute-Metabolite-Quantification-Using-an-Internal-Water-Reference)
+* [Cramér Ráo Lower Bounds](../wiki/Cramér-Ráo-Lower-Bounds)
