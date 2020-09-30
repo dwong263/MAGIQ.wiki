@@ -43,7 +43,8 @@ Use the following settings:
 
 Hit the "Finish" button in the "Finish configuration" window to launch VcXsrv.
 
-**Note that this is something that needs to be relaunched after every reboot.** 
+* **Note that this is something that needs to be relaunched after every reboot.**
+* **If you're using WSL2 instead of WSL,** you'll need the configuration detailed [here](<https://github.com/microsoft/WSL/issues/4106>).
 
 ## git
 To download code from GitHub, you will need `git`. Install `git` for Windows from <a href="https://git-scm.com/download/win">here</a>.
@@ -61,7 +62,7 @@ You can use git to clone the GitHub repository and obtain the software. Download
 git clone https://github.com/dwong263/MAGIQ
 ```
 
-# Installation MAGIQ Dependencies
+# Installing MAGIQ Dependencies
 ## The Simple Stuff
 1. Install <b>PyQt5</b>.
 ```sh
@@ -114,7 +115,7 @@ A splash screen should pop up after running this command. Hit "Ok" on the splash
 ### Installing FSL
 Installation of FSL occurs in the WSL Ubuntu environment. First, open a **command prompt** window and navigate to `<Software Folder>/MAGIQ/dep`. Then, enter the `wsl` command to start an Ubuntu terminal session. To install FSL, we need to first install Python 2.7 and pip for Python 2. <a href="https://linuxize.com/post/how-to-install-pip-on-ubuntu-20.04/">These</a> instructions should work.
 
-Python 2.7 and pip for Python 2 are needed because the FSL installation script requires Python 2.7 to run properly. An version of this installation script is provided with MAGIQ. This is because the default FSL installation script does not detect the operating system correctly. Use the following instructions to run the script:
+Python 2.7 and pip for Python 2 are needed because the FSL installation script requires Python 2.7 to run properly. A "custom" version of this installation script is provided with MAGIQ. This is because the default FSL installation script does not detect the operating system correctly. Use the following instructions to run the script:
 
 1. Install `distro` so the operating system is detected correctly.
 ```sh
@@ -132,13 +133,12 @@ cd ~
 vim .profile
 ```
 2. Hit "i" on your keyboard to enter insert mode.
-3. Add the following to the end of the file:3.  and adding these lines to the end of the file:
+3. Add the following to the end of the file:
 ```sh
 FSLDIR=/usr/local/fsl 
 . ${FSLDIR}/etc/fslconf/fsl.sh 
 PATH=${FSLDIR}/bin:${PATH} 
 export FSLDIR PATH
-export DISPLAY=:0
 ```
 4. Save the file by hitting the "Esc" key on your keyboard. Then type `:x` and hit "Enter".
 
@@ -190,7 +190,6 @@ It seems that PyGAMMA built under Python 3.7.7 cannot be imported  successfully 
 2. Make a new directory called `pygamma`
 3. Copy all files from `gamma\pygamma\dist_staging`
 4. Delete the egg file (`pygamma-4.3.4rc1-py3.7.egg`)
-
 
 # Launch MAGIQ
 Your installation is now complete! Open a new command prompt window and navigate to the folder containing the MAGIQ files and launch the program with the following commands:
