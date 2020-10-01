@@ -92,7 +92,10 @@ pyenv local 3.7.7
 ## The Simple Stuff
 1. Install <b>PyQt5</b>.
 ```sh
-sudo apt install qtchooser
+sudo apt install -y qtchooser libxcb-icccm4-dev libxcb-image0-dev libxcb-keysyms1-dev \
+libxcb-render-util0-dev libxcb-xfixes0-dev libxcb-xinerama0-dev libxcb-xkb-dev \
+libxkbcommon-x11-dev
+
 sudo pip install PyQt5
 ```
 2. Install <b>scipy</b> and <b>numpy</b>.
