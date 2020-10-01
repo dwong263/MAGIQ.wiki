@@ -147,11 +147,7 @@ With Equation 13, a metabolite concentration with respect to the entire volume o
 spectroscopic voxel was found. To determine the concentration of the metabolite in brain
 tissue alone, the dilution equation can be applied:
 <p align="center">
-<img src="https://latex.codecogs.com/svg.latex?\begin{align*}
-  c_\text{tissue} V_\text{tissue} &= c_\text{voxel} V_\text{voxel} \\
-  c_\text{tissue} &= c_\text{voxel} \frac{V_\text{voxel}}{V_\text{tissue}} \\
-  c_\text{tissue} &= c_\text{voxel} \frac{1}{f_{GM} + f_{WM}}
-\end{align*}" />
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*} c_\text{tissue} V_\text{tissue} &= c_\text{voxel} V_\text{voxel} \\ c_\text{tissue} &= c_\text{voxel} \frac{V_\text{voxel}}{V_\text{tissue}} \\ c_\text{tissue} &= c_\text{voxel} \frac{1}{f_{GM} + f_{WM}}\end{align*}" />
 </p>
 
 Thus, the metabolite concentration in brain tissue is:
@@ -163,7 +159,6 @@ Thus, the metabolite concentration in brain tissue is:
 Equation 14 can be simplified by multiplying the dilution volume correction
 through the relaxation correction term for the metabolite signal:
 <p align="center">
-<img src="https://latex.codecogs.com/svg.latex?\begin{align*}[M]_\text{tissue} = & ~ \left(\frac{\sum_k^K A_k^m}{A_W}\right) \times \left(\frac{f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W}  R_{CSF}^{W}}{{f_{GM}} R_{GM}^{m} + {f_{WM}}  R_{WM}^{m}}\right) \\ & \times \left(\frac{N_\text{avg}^{W}}{N_\text{avg}^{m}} \times \frac{\rho^W}{\rho^m} \times \frac{G^W}{G^m}\right) \times \left(55.14 \text{ M}\right)
-\end{align*}" />
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}[M]_\text{tissue} = & ~ \left(\frac{\sum_k^K A_k^m}{A_W}\right) \times \left(\frac{f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W}  R_{CSF}^{W}}{{f_{GM}} R_{GM}^{m} + {f_{WM}}  R_{WM}^{m}}\right) \\ & \times \left(\frac{N_\text{avg}^{W}}{N_\text{avg}^{m}} \times \frac{\rho^W}{\rho^m} \times \frac{G^W}{G^m}\right) \times \left(55.14 \text{ M}\right)\end{align*}" />
 <br><i>Equation 15</i>
 </p>
