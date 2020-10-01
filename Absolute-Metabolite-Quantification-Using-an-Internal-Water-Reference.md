@@ -132,11 +132,7 @@ Combining Equations 7 and 9, the final equation for the corrected metabolite sig
 ## Voxel Concentration
 The equation to calculate the concentration of a metabolite with respect to the entire of the spectroscopic voxel volume is obtained by substituting Equations 10 and 11 into Equation 1:
 <p align="center">
-<img src="https://latex.codecogs.com/svg.latex?\begin{align*}
-  [M]_\text{voxel} = & ~ \left(\frac{\sum_k^K A_k^m}{N_\text{avg}^{m} ~ \rho^m ~ G^m \left(\frac{f_{GM}}{f_{GM}+f_{WM}} R_{GM}^{m} + \frac{f_{WM}}{f_{GM}+f_{WM}}  R_{WM}^{m}\right)}\right) \nonumber \\
-        & \times \left(\frac{A_W}{N_\text{avg}^W ~ \rho^W ~ G^W \left(f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W}  R_{CSF}^{W}\right)}\right)^{-1} \\
-        & \times 55.14 \text{ M} \nonumber
-\end{align*}" />
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}[M]_\text{voxel} = & ~ \left(\frac{\sum_k^K A_k^m}{N_\text{avg}^{m} ~ \rho^m ~ G^m \left(\frac{f_{GM}}{f_{GM}+f_{WM}} R_{GM}^{m} + \frac{f_{WM}}{f_{GM}+f_{WM}}  R_{WM}^{m}\right)}\right) \\ & \times \left(\frac{A_W}{N_\text{avg}^W ~ \rho^W ~ G^W \left(f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W}  R_{CSF}^{W}\right)}\right)^{-1} \\ & \times 55.14 \text{ M} \end{align*}" />
 <br><i>Equation 12</i>
 </p>
 
@@ -167,8 +163,7 @@ Thus, the metabolite concentration in brain tissue is:
 Equation 14 can be simplified by multiplying the dilution volume correction
 through the relaxation correction term for the metabolite signal:
 <p align="center">
-<img src="https://latex.codecogs.com/svg.latex?\begin{align*}[M]_\text{tissue} = & ~ \left(\frac{\sum_k^K A_k^m}{A_W}\right) \times \left(\frac{f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W}  R_{CSF}^{W}}{{f_{GM}} R_{GM}^{m} + {f_{WM}}  R_{WM}^{m}}\right) \nonumber \\
-        & \times \left(\frac{N_\text{avg}^{W}}{N_\text{avg}^{m}} \times \frac{\rho^W}{\rho^m} \times \frac{G^W}{G^m}\right) \times \left(55.14 \text{ M}\right)
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}[M]_\text{tissue} = & ~ \left(\frac{\sum_k^K A_k^m}{A_W}\right) \times \left(\frac{f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W}  R_{CSF}^{W}}{{f_{GM}} R_{GM}^{m} + {f_{WM}}  R_{WM}^{m}}\right) \\ & \times \left(\frac{N_\text{avg}^{W}}{N_\text{avg}^{m}} \times \frac{\rho^W}{\rho^m} \times \frac{G^W}{G^m}\right) \times \left(55.14 \text{ M}\right)
 \end{align*}" />
 <br><i>Equation 15</i>
 </p>

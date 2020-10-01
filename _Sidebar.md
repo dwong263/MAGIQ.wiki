@@ -40,6 +40,7 @@
 
 [BARSTOOL User Guide](../wiki/BARSTOOL-Overview)
 * [Amplitudes / CRLBs Tab](../wiki/BARSTOOL-Amplitudes-and-CRLBs)
+* [Brain Extraction Tab](../wiki/BARSTOOL-Brain-Extraction)
 
 Background Information
 * [Absolute Metabolite Quantification Using an Internal Water Reference](../wiki/Absolute-Metabolite-Quantification-Using-an-Internal-Water-Reference)
