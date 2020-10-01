@@ -55,11 +55,11 @@ Thus, Equation 3 may be rewritten as:
 <br><i>Equation 4</i>
 </p>
 
-Since the objective of the <img src="https://latex.codecogs.com/svg.latex?T_1"> and <img src="https://latex.codecogs.com/svg.latex?T_2"> relaxation correction is to determine the signal without <img src="https://latex.codecogs.com/svg.latex?T_1"> or <img src="https://latex.codecogs.com/svg.latex?T_2"> relaxation, applying a correction for <img src="https://latex.codecogs.com/svg.latex?T_1"> and <img src="https://latex.codecogs.com/svg.latex?T_2"> is the same as solving for <img src="https://latex.codecogs.com/svg.latex?M_0">. Solving \eqref{eq:relax_multi_2} for <img src="https://latex.codecogs.com/svg.latex?M_0"> results in:
+Since the objective of the <img src="https://latex.codecogs.com/svg.latex?T_1"> and <img src="https://latex.codecogs.com/svg.latex?T_2"> relaxation correction is to determine the signal without <img src="https://latex.codecogs.com/svg.latex?T_1"> or <img src="https://latex.codecogs.com/svg.latex?T_2"> relaxation, applying a correction for <img src="https://latex.codecogs.com/svg.latex?T_1"> and <img src="https://latex.codecogs.com/svg.latex?T_2"> is the same as solving for <img src="https://latex.codecogs.com/svg.latex?M_0">. Solving Equation 4 for <img src="https://latex.codecogs.com/svg.latex?M_0"> results in:
 
 <p align="center">
 <img src="https://latex.codecogs.com/svg.latex?M_0 = \frac{M_{xy}}{f_{GM} \alpha_{GM} R_{GM} + f_{WM} \alpha_{WM} R_{WM} + f_{CSF} \alpha_{CSF}  R_{CSF}}">
-<br><i>Equation 4</i>
+<br><i>Equation 5</i>
 </p>
 
 where
@@ -74,7 +74,7 @@ Equation 4 may be applied directly to correct the measured water signal for <img
 
 <p align="center">
 <img src="https://latex.codecogs.com/svg.latex?\begin{align*}&space;\hat{S}_W&space;=&space;\frac{S_W}{f_{GM}&space;\alpha_{GM}^{W}&space;R_{GM}^{W}&space;&plus;&space;f_{WM}&space;\alpha_{WM}^{W}&space;R_{WM}^{W}&space;&plus;&space;f_{CSF}&space;\alpha_{CSF}^{W}&space;R_{CSF}^{W}}&space;\label{eq:relax_corr_water}&space;\end{align}" title="\begin{align} \hat{S}_W = \frac{S_W}{f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W} R_{CSF}^{W}} \label{eq:relax_corr_water} \end{align*}" />
-<br><i>Equation 5</i>
+<br><i>Equation 6</i>
 </p>
 
 where
@@ -90,7 +90,7 @@ Unlike the measured water signal, Equation 4 cannot be directly applied to corre
 
 <p align="center">
 <img src="https://latex.codecogs.com/svg.latex?\begin{align*}&space;\hat{S}_m&space;=&space;\frac{S_m}{\frac{f_{GM}}{f_{GM}&plus;f_{WM}}&space;R_{GM}^{m}&space;&plus;&space;\frac{f_{WM}}{f_{GM}&plus;f_{WM}}&space;R_{WM}^{m}}&space;\label{eq:relax_corr_metab}&space;\end{align*}" title="\begin{align*} \hat{S}_m = \frac{S_m}{\frac{f_{GM}}{f_{GM}+f_{WM}} R_{GM}^{m} + \frac{f_{WM}}{f_{GM}+f_{WM}} R_{WM}^{m}} \label{eq:relax_corr_metab} \end{align*}" />
-<br><i>Equation 6</i>
+<br><i>Equation 7</i>
 </p>
 
 where <img src="https://latex.codecogs.com/svg.latex?R_{GM}^{m}"> and <img src="https://latex.codecogs.com/svg.latex?R_{WM}^{m}"> are the corresponding relaxation terms of Equation 4 using the tissue specific <img src="https://latex.codecogs.com/svg.latex?T_1"> and <img src="https://latex.codecogs.com/svg.latex?T_2"> relaxation rates of metabolite <i>m</i>. <img src="https://latex.codecogs.com/svg.latex?S_m = \sum_k^K A_k^m">, the sum of the amplitudes of the metabolite as determined by the fitted prior-knowledge model.
@@ -102,3 +102,73 @@ In addition to corrections for <img src="https://latex.codecogs.com/svg.latex?T_
 2. A correction for the number of MRS-visible <sup>1</sup>H nuclei in the water molecule
 3. Corrections for any gain and scaling factors applied by the scanner and during post-processing
 
+These corrections are applied as follows:
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}\hat{S}_W = \frac{S_W}{N_\text{avg}^{W} ~ \rho^W ~ G^W}\end{align*}" />
+<br><i>Equation 8</i>
+</p>
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}\hat{S}_m = \frac{S_m}{N_\text{avg}^{m} ~ \rho^m ~ G^m}\end{align*}" />
+<br><i>Equation 9</i>
+</p>
+
+# Summary of Corrections for the Measured Water Signal
+Combining Equations 6 and 8, the final equation for the corrected water signal is:
+<p align="center">
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}\hat{S}_W = \frac{A_W}{N_\text{avg}^W ~ \rho^W ~ G^W \left(f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W}  R_{CSF}^{W}\right)}\end{align*}" />
+<br><i>Equation 10</i>
+</p>
+
+# Summary of Corrections for the Measured Metabolite Signal
+Combining Equations 7 and 9, the final equation for the corrected metabolite signal is:
+<p align="center">
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}\hat{S}_m = \frac{\sum_k^K A_k^m}{N_\text{avg}^{m} ~ \rho^m ~ G^m \left(\frac{f_{GM}}{f_{GM}+f_{WM}} R_{GM}^{m} + \frac{f_{WM}}{f_{GM}+f_{WM}}  R_{WM}^{m}\right)}\end{align*}" />
+<br><i>Equation 11</i>
+</p>
+
+# Metabolite Quantification Equations
+## Voxel Concentration
+The equation to calculate the concentration of a metabolite with respect to the entire of the spectroscopic voxel volume is obtained by substituting Equations 10 and 11 into Equation 1:
+<p align="center">
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}
+  [M]_\text{voxel} = & ~ \left(\frac{\sum_k^K A_k^m}{N_\text{avg}^{m} ~ \rho^m ~ G^m \left(\frac{f_{GM}}{f_{GM}+f_{WM}} R_{GM}^{m} + \frac{f_{WM}}{f_{GM}+f_{WM}}  R_{WM}^{m}\right)}\right) \nonumber \\
+        & \times \left(\frac{A_W}{N_\text{avg}^W ~ \rho^W ~ G^W \left(f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W}  R_{CSF}^{W}\right)}\right)^{-1} \\
+        & \times 55.14 \text{ M} \nonumber
+\end{align*}" />
+<br><i>Equation 12</i>
+</p>
+
+Equation 12 may be simplified into:
+<p align="center">
+<img src="images/misc/absquant_eq13.png" width="600"/>
+<br><i>Equation 13</i>
+</p>
+
+## Tissue Concentration
+With Equation 13, a metabolite concentration with respect to the entire volume of the
+spectroscopic voxel was found. To determine the concentration of the metabolite in brain
+tissue alone, the dilution equation can be applied:
+<p align="center">
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}
+  c_\text{tissue} V_\text{tissue} &= c_\text{voxel} V_\text{voxel} \\
+  c_\text{tissue} &= c_\text{voxel} \frac{V_\text{voxel}}{V_\text{tissue}} \\
+  c_\text{tissue} &= c_\text{voxel} \frac{1}{f_{GM} + f_{WM}}
+\end{align*}" />
+</p>
+
+Thus, the metabolite concentration in brain tissue is:
+<p align="center">
+<img src="images/misc/absquant_eq14.png" width="600"/>
+<br><i>Equation 14</i>
+</p>
+
+Equation 14 can be simplified by multiplying the dilution volume correction
+through the relaxation correction term for the metabolite signal:
+<p align="center">
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}[M]_\text{tissue} = & ~ \left(\frac{\sum_k^K A_k^m}{A_W}\right) \times \left(\frac{f_{GM} \alpha_{GM}^{W} R_{GM}^{W} + f_{WM} \alpha_{WM}^{W} R_{WM}^{W} + f_{CSF} \alpha_{CSF}^{W}  R_{CSF}^{W}}{{f_{GM}} R_{GM}^{m} + {f_{WM}}  R_{WM}^{m}}\right) \nonumber \\
+        & \times \left(\frac{N_\text{avg}^{W}}{N_\text{avg}^{m}} \times \frac{\rho^W}{\rho^m} \times \frac{G^W}{G^m}\right) \times \left(55.14 \text{ M}\right)
+\end{align*}" />
+<br><i>Equation 15</i>
+</p>
