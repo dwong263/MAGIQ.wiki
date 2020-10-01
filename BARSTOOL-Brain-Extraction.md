@@ -47,6 +47,10 @@ Clicking the **Check Test Thresholds** button will open FSLEyes with all the "te
 
 ... and slide the *Opacity* bar ( <img src="images/barstool/bext_thresh_opac.png"> ) to visualize how well the corresponding test threshold performed.
 
+<p align="center">
+<img src="images/barstool/bext_thresh_fsleyes.png" width="500">
+</p>
+
 Note down the best performing test threshold, and select it in the **Select Best Threshold:** drop down menu in BARSTOOL. Hit **Confirm Intensity Threshold** to confirm your selection.
 
 # Run Brain Extraction
