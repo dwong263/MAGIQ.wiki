@@ -54,7 +54,11 @@ Clicking the **Check Test Thresholds** button will open FSLEyes with all the "te
 Note down the best performing test threshold, and select it in the **Select Best Threshold:** drop down menu in BARSTOOL. Hit **Confirm Intensity Threshold** to confirm your selection.
 
 # Run Brain Extraction
-Run `bet` with your selected fractional intensity threshold on the *currently loaded image* by clicking the **Run Brain Extraction (FSL BET)** button. This produce a brain extracted image with the suffix `_std_brain.nii.gz` and delete all of the test images generated in the previous step.
+Run `bet` with your selected fractional intensity threshold on the *currently loaded image* by clicking the **Run Brain Extraction (FSL BET)** button. This produces two files:
+1. A brain extracted image with the suffix `_std_brain.nii.gz`
+2. The corresponding mask with the suffix `_std_brain_mask.nii.gz`
+
+It will also delete all of the test images generated in the previous step.
 
 After this operation is complete, the application will load the next image (e.g. `--- Processing Image 2 of <n> ---` and re-enable the **Launch FSLEyes** button in the **Identify Brain Isocenter** panel. Process the next image starting from the *[Identify Brain Isocenter](#identify-brain-isocenter)* step.
 
