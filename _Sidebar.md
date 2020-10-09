@@ -42,6 +42,7 @@
 * [Amplitudes / CRLBs Tab](../wiki/BARSTOOL-Amplitudes-and-CRLBs)
 * [Brain Extraction Tab](../wiki/BARSTOOL-Brain-Extraction)
 * [Brain Segmentation Tab](../wiki/BARSTOOL-Brain-Segmentation)
+* [Set Parameters Tab](../wiki/BARSTOOL-Set-Parameters)
 
 Background Information
 * [Absolute Metabolite Quantification Using an Internal Water Reference](../wiki/Absolute-Metabolite-Quantification-Using-an-Internal-Water-Reference)
