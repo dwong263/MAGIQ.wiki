@@ -43,6 +43,7 @@
 * [Brain Extraction Tab](../wiki/BARSTOOL-Brain-Extraction)
 * [Brain Segmentation Tab](../wiki/BARSTOOL-Brain-Segmentation)
 * [Set Parameters Tab](../wiki/BARSTOOL-Set-Parameters)
+* [Quantify Metabolites Tab](../wiki/BARSTOOL-Quantify-Metabolites)
 
 Background Information
 * [Absolute Metabolite Quantification Using an Internal Water Reference](../wiki/Absolute-Metabolite-Quantification-Using-an-Internal-Water-Reference)
