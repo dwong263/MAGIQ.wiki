@@ -100,6 +100,8 @@ Once the files are selected, the *Save File Name* textbox will populate with you
 
 There is also an option to select the scanner type. ***Currently, you can only select the Siemens option.*** There are plans to support spectroscopy acquisitions from non-Siemens scanners in the future. Because BARSTOOL was developed as a in-house tool for the Centre of Functional and Metabolic Mapping at Robarts Research Institute, where only Siemens scanners are used for human acquisitions, BARSTOOL only supports Siemens scanners for now. Selecting the *Siemens* option results in BARSTOOL searching for `*.rda` files.
 
+**If you are working with rodent data using a Bruker or Varian small animal scanner, please use [the rodent version of BARSTOOL (BARSTOOL-RV)](../wiki/BARSTOOLRV-Overview) instead.**
+
 # Run Quantification Process
 Click the **Run Quantification** button to begin calculations. You can keep track of the progress by checking the output in the command prompt / console.
 

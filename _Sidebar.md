@@ -45,6 +45,12 @@
 * [Set Parameters Tab](../wiki/BARSTOOL-Set-Parameters)
 * [Quantify Metabolites Tab](../wiki/BARSTOOL-Quantify-Metabolites)
 
-Background Information
+[BARSTOOL-RV User Guide](../wiki/BARSTOOLRV-Overview)
+* [Amplitudes / CRLBs Tab](../wiki/BARSTOOLRV-Amplitudes-and-CRLBs)
+* [Brain Extraction & Segmentation Tab](../wiki/BARSTOOLRV-Brain-Extraction-and-Segmentation)
+* [Set Parameters Tab](../wiki/BARSTOOLRV-Set-Parameters)
+* [Quantify Metabolites Tab](../wiki/BARSTOOLRV-Quantify-Metabolites)
+
+<u>Background Information</u>
 * [Absolute Metabolite Quantification Using an Internal Water Reference](../wiki/Absolute-Metabolite-Quantification-Using-an-Internal-Water-Reference)
 * [Cramér Ráo Lower Bounds](../wiki/Cramér-Ráo-Lower-Bounds)
