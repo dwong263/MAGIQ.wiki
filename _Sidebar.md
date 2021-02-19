@@ -51,6 +51,6 @@
 * [Set Parameters Tab](../wiki/BARSTOOLRV-Set-Parameters)
 * [Quantify Metabolites Tab](../wiki/BARSTOOLRV-Quantify-Metabolites)
 
-<u>Background Information</u>
+Background Information
 * [Absolute Metabolite Quantification Using an Internal Water Reference](../wiki/Absolute-Metabolite-Quantification-Using-an-Internal-Water-Reference)
 * [Cramér Ráo Lower Bounds](../wiki/Cramér-Ráo-Lower-Bounds)
