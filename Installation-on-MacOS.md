@@ -1,3 +1,5 @@
+**<u>Note:</u> As I do not have a MacOS machine personally, I have yet to test these results fully. Please proceed with caution.**
+
 # Installing the Basics
 ## Python
 Since, a specific version of Python is required for PyGAMMA as well as the MATLAB Python Engine, installing Python via pyenv is recommended. Download pyenv from <a href="https://github.com/pyenv/pyenv">here</a>. There are installation instructions on that link, but a summary is provided here.
@@ -135,8 +137,9 @@ The FSL software suite requires the X11 windowing system. Please install <a href
 
 <b>Installing FSL</b>
 
-An FSL installation script is provided with MAGIQ. This is because the default FSL installation script does not detect the operating system correctly. Use the following instructions to run the script
-1. Set the local python environment to version 2.7.18.
+A "custom" version of this installation script is provided with MAGIQ. This is because the default FSL installation script does not detect the operating system correctly. Use the following instructions to run the script:
+
+1. Set the local python environment to version 2.7.18. This is necessary as the FSL installation script requires Python 2.7 to run properly.
 ```sh
 pyenv local 2.7.18
 ```
