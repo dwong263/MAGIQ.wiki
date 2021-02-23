@@ -1,3 +1,5 @@
+_**Note: Document unfinished. Currently being written!**_
+
 # Overview
 
 This tab allows you to skull-strip your reference anatomical images, produce a three-dimensional mask image representing the spectroscopy voxel, and produce a binary segmentation of CSF versus tissue. Different skull-stripping tools are used for acquisitions from the Varian small animal scanners and acquisitions from the Bruker small animal scanners. This is why there are two sub-tabs, one named "Varian" and another named "Bruker" (<img src="images/barstool-rv/bes_tabs.png">).
@@ -86,3 +88,69 @@ data/
 
 ## Run Brain Extraction
 Click the **Run Brain Extraction** button to skull-strip the anatomical image. Ensure you have [edited the helper function](#helper-function) to have the appropriate parameters.
+
+## Run Tissue / CSF Extraction
+Click the **Run Tissue / CSF Extraction** button to isolate the 
+
+# Processing Bruker Data
+## Prepare Files
+### Selecting File Directories
+First, select the directories that contain your image acquisition by clicking the **Select Mouse Directories** button. You may only select one directory.
+
+<p align="center">
+<img src="images/barstool-rv/bes_select_bruker.png" width="600">
+</p>
+
+For Bruker datasets, BARSTOOL-RV expects an anatomical image in `*.nii.gz` format, with the name of the file identical to the folder name. For example, if a Bruker dataset is called "BrownRat2_20190627_1", then the anatomical image should be located within the "BrownRat2_20190627_1" folder should be called "BrownRat2_20190627_1.nii.gz". 
+
+```
+data/
+├── results/
+│   ├── BrownRat2_20190627_1/
+│   │   ├── sup/
+│   │   ├── uns/
+│   │   ├── BrownRat2_20190627_1.nii.gz
+```
+
+### Specify Brain Extraction Parameters and Run Brain Extraction
+For Bruker data, BARSTOOL-RV  uses the [RATS](https://www.iibi.uiowa.edu/rats-rodent-brain-mri) skull-stripping method from The Iowa Institute for Biomedical Imaging. Please refer to the associated paper for a more in depth description of the parameters. In brief, the parameters are as follows:
+
+|     Parameter      |     Description     |   Default |
+|:-------------------|:--------------------|:----------|
+| k | Approximate number of voxels that separate brain and skull. | 2 |
+| t | Intensity threshold. Usually set to the mean intensity of the image.<br>*Note that this parameter is not yet changeable.* | 10 |
+| v | Volume threshold. Usually set to 1650 mm<sup>3</sup> for rats and 380 mm<sup>3</sup> for mice. | 1650 |
+
+Hit the **Run Brain Extraction** button to run the brain extraction. BARSTOOL-RV will produce a `*_brain.nii.gz` containing the brain extracted image within the Bruker data directory. BARSTOOL-RV will also produce a `*_mask.nii.gz` containing the corresponding brain mask image. Using the example above ("BrownRat2_20190627_1"), a completed brain extraction will result in:
+```
+data/
+├── results/
+│   ├── BrownRat2_20190627_1/
+│   │   ├── sup/
+│   │   ├── uns/
+│   │   ├── BrownRat2_20190627_1.nii.gz
+│   │   ├── BrownRat2_20190627_1_brain.nii.gz
+│   │   ├── BrownRat2_20190627_1_mask.nii.gz
+```
+
+### Run Voxel Alignment
+Next, hit the **Run Voxel Alignment** button  to generate a three-dimensional mask image representing the spectroscopy voxel for the selected dataset. This will produce a `*_voxel_overlay.nii.gz` file containing this image. `*_voxel_overlay.nii.gz` is spatially aligned with `*_brain.nii.gz` and may be overlaid together in fsleyes to visualize the placement of the spectroscopy voxel.
+
+<p align="center">
+<img src="images/barstool-rv/bes_mrsvoxel_bruker.png" width="600">
+</p>
+
+Using the example above ("BrownRat2_20190627_1"), a completed voxel alignment extraction will result in:
+```
+data/
+├── results/
+│   ├── BrownRat2_20190627_1/
+│   │   ├── sup/
+│   │   ├── uns/
+│   │   ├── BrownRat2_20190627_1.nii.gz
+│   │   ├── BrownRat2_20190627_1_brain.nii.gz
+│   │   ├── BrownRat2_20190627_1_mask.nii.gz
+│   │   ├── BrownRat2_20190627_1_voxel_overlay.nii.gz
+```
+
+##
