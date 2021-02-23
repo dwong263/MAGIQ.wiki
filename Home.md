@@ -78,6 +78,8 @@ BARSTOOL-RV is a version of the BARSTOOL program that works specifically for rod
 
 See the [BARSTOOL-RV User Guide](../wiki/BARSTOOLRV-Overview) for usage instructions.
 
+_**Note that the "Bruker" aspects of this program has yet to be finalized. Use at your own peril!**_
+
 # Credits
 **PINTS**: Dickson Wong (dwong263@uwo.ca)
 

@@ -2,6 +2,8 @@
 
 This is the rodent version of BARSTOOL. It performs the same general functions as [vanilla BARSTOOL](../wiki/BARSTOOL-Overview), but specifically supports file formats from small animal scanner vendors (Varian and Bruker) and provides tools specifically for rodent brain extraction as well as tissue/cerebrospinal fluid (CSF) segmentation of the rodent brain.
 
+_**Note that the "Bruker" aspects of this program has yet to be finalized. Use at your own peril!**_
+
 # Layout
 BARSTOOL-RV is organized in a tabbed layout format. Each tab corresponds to a step in the process of producing absolute metabolite quantifications.
 
